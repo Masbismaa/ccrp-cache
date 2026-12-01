@@ -1,0 +1,1288 @@
+[
+ {
+  "version": "v1.5.3",
+  "date": "29/11/2026",
+  "items": [
+   {
+    "type": "FIX",
+    "text": "Stres sekarang naik +3 saat ada tembakan dalam jarak 30 meter (dulu +2 dalam 20 meter, hampir tidak terasa), maksimal sekali tiap 5 detik."
+   },
+   {
+    "type": "ADD",
+    "text": "Penembak juga ikut stres +2 saat menembak (tidak berlaku di latihan menembak Ammu-Nation)."
+   },
+   {
+    "type": "FIX",
+    "text": "Vest di badan tidak berkedip lagi saat membawa pistol. Selama vest dipakai, pistol tidak tampil di pinggang."
+   },
+   {
+    "type": "FIX",
+    "text": "Saat memakai vest, tembakan atau pukulan ke kepala, tangan dan kaki sekarang mengurangi darah, armor tetap utuh. Armor hanya berkurang kalau yang kena dada, perut atau punggung."
+   },
+   {
+    "type": "ADD",
+    "text": "Pemain baru di bawah level 3 tidak bisa memukul. Pukulan dan senjata jarak dekat dari pemain di bawah level 3 tidak memberi damage."
+   },
+   {
+    "type": "ADJ",
+    "text": "Latihan menembak di Ammu-Nation sekarang memakai senjata pinjaman, peluru milik sendiri tidak berkurang. Target latihan bergerak dan menyebar di seluruh ruang tembak."
+   },
+   {
+    "type": "ADJ",
+    "text": "Skill senjata naik lebih lambat dan turun pelan kalau lama tidak latihan."
+   },
+   {
+    "type": "ADJ",
+    "text": "Country Rifle dan peluru karet di Ammu-Nation ditutup sementara."
+   },
+   {
+    "type": "ADD",
+    "text": "Alat GYM milik negara sekarang terpasang otomatis, selalu kondisi penuh, dan tidak aus."
+   },
+   {
+    "type": "FIX",
+    "text": "/fitness sekarang mengurangi rasa haus, bukan menambah."
+   },
+   {
+    "type": "FIX",
+    "text": "Rute GPS tidak lagi dihitung ulang terus saat jauh dari jalan."
+   },
+   {
+    "type": "FIX",
+    "text": "Vest dan armor tidak hilang lagi setelah admin /aod (on lalu off duty)."
+   },
+   {
+    "type": "ADD",
+    "text": "/vestoff untuk melepas vest. Vest yang dilepas dibuang, tidak kembali ke inventory."
+   },
+   {
+    "type": "ADD",
+    "text": "/stats sekarang menampilkan status ekonomi di bawah uang (Poor, Lower Class, Middle Class, Upper Class, Rich) dari uang tunai + bank."
+   },
+   {
+    "type": "DEL",
+    "text": "/renewplate dihapus. Plat yang habis masa berlakunya dicabut, beli plat baru lewat /buyplate."
+   },
+   {
+    "type": "FIX",
+    "text": "Mapping LSPD, LSES, City Hall dan Mechanic Center tidak berkedip lagi di semua pengaturan grafik (termasuk Potato dan Low), dan tidak jatuh menembus lantai."
+   },
+   {
+    "type": "FIX",
+    "text": "Setelah masuk/keluar pintu atau teleport, karakter ditahan sebentar sampai mapping selesai dimuat (maksimal 5 detik), supaya tidak jatuh."
+   },
+   {
+    "type": "FIX",
+    "text": "Fightstyle Kungfu dan Grabkick di GYM sekarang bisa dibeli dan dipilih di /changefightstyle. Fightstyle tidak lagi didapat gratis saat uang kurang."
+   },
+   {
+    "type": "FIX",
+    "text": "Semua pintu masuk/keluar interior (termasuk LSES, LSPD, City Hall) sekarang menahan karakter sampai mapping termuat. Kalau tetap jatuh menembus lantai dalam 12 detik setelah lewat pintu, karakter otomatis dikembalikan ke depan pintu."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti cheat: deteksi tambahan untuk AirBreak pelan dan Fly Hack yang sebelumnya lolos. Posisi dikembalikan saat terdeteksi, terdeteksi 2x dalam 1 menit = kick."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti cheat: damage dari luar jangkauan senjata atau dari interior/world lain (silent aim, damage palsu) dibatalkan, darah dan armor korban tetap utuh. Terdeteksi 2x dalam 1 menit = kick."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti cheat: car troll / rvanka (kendaraan kosong ditarik, diteleport atau dilempar cheat) ditolak, kendaraan tetap di tempatnya dan admin mendapat laporan."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti cheat: tembakan ke pemain atau kendaraan dari luar jangkauan senjata tidak dikirim ke pemain lain (tidak ada damage)."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti cheat: Super Jump (melompat lebih dari 8 meter) dan masuk kendaraan yang terkunci (bypass kunci) terdeteksi. Posisi dikembalikan atau dikeluarkan dari kendaraan, terdeteksi 2x dalam 1 menit = kick."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti cheat: bot yang menyamar jadi NPC untuk memenuhi slot server langsung di-kick."
+   },
+   {
+    "type": "FIX",
+    "text": "Anti cheat spawn senjata diperketat: server sekarang mencatat sendiri senjata yang benar-benar diberikan. Senjata hasil cheat langsung dibuang (senjata asli tetap), tembakan dan damage-nya tidak berlaku, dan pemain di-kick."
+   },
+   {
+    "type": "FIX",
+    "text": "Anti cheat darah dan armor diperketat: server mencatat sendiri darah dan armor yang diberikan. Darah atau armor yang naik tanpa dari server langsung dikembalikan, terdeteksi 2x dalam 1 menit = kick."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti cheat damage hack: peluru yang mengenai pemain lebih cepat dari batas senjatanya ditolak (tidak ada damage), terdeteksi 2x dalam 1 menit = kick."
+   }
+  ]
+ },
+ {
+  "version": "v1.5.2",
+  "date": "26/11/2026",
+  "items": [
+   {
+    "type": "ADD",
+    "text": "Bisnis Weapons (Ammu-Nation) sekarang bisa dipakai belanja tanpa lisensi: Kevlar Vest legal (armor 90), Country Rifle berisi 10 peluru karet, peluru karet x20, dan latihan menembak."
+   },
+   {
+    "type": "ADD",
+    "text": "Peluru karet untuk Country Rifle: damage ke orang kecil, tidak membuat luka atau pendarahan, dan tidak bisa membunuh. Korban yang darahnya tinggal sedikit pingsan 10 detik lalu bangun sendiri."
+   },
+   {
+    "type": "ADD",
+    "text": "Menembakkan rifle berburu tanpa lisensi senjata termasuk berburu ilegal. Kamu akan mendapat peringatan dan polisi bisa menindak."
+   },
+   {
+    "type": "ADJ",
+    "text": "Skill tembak sekarang per karakter dan dimulai dari 0 untuk semua pemain, termasuk faction. Dulu semua otomatis maksimal."
+   },
+   {
+    "type": "ADD",
+    "text": "Latihan menembak di Ammu-Nation: 120 detik menembak papan target, tiap kena skill senjata yang dipakai naik. Peluru memakai milik sendiri."
+   },
+   {
+    "type": "ADD",
+    "text": "/skill sekarang menampilkan skill tembak tiap senjata (Poor, Gangster, Hitman) dan skill job Lumberjack, Farmer, Mechanic, Taxi."
+   },
+   {
+    "type": "ADD",
+    "text": "Skill Lumberjack dan Farmer naik dari Unload Tree dan jual hasil panen, bonus gaji naik tiap level."
+   },
+   {
+    "type": "ADD",
+    "text": "Skill Mechanic dan Taxi naik dari servis kendaraan orang lain dan mengantar penumpang, bonus EXP naik tiap level."
+   },
+   {
+    "type": "FIX",
+    "text": "/repairgun dan Repair gun di Ammu-Nation sekarang memakai batas durability 500 untuk semua senjata. Rifle dan Shotgun sekarang bisa diperbaiki."
+   },
+   {
+    "type": "FIX",
+    "text": "/weapons dan /weapon view tidak terpotong lagi saat membawa banyak senjata, dan durability tampil dengan batasnya (contoh 347/500)."
+   },
+   {
+    "type": "ADJ",
+    "text": "Harga material arms dealer sekarang berubah-ubah antara $5 dan $10 dan berganti tiap 4 jam. Cek harga dan kapan berganti lewat /buymaterials."
+   }
+  ]
+ },
+ {
+  "version": "v1.5.1",
+  "date": "26/11/2026",
+  "items": [
+   {
+    "type": "ADD",
+    "text": "Vest sekarang terlihat di badan: selama armor masih ada, rompi terpasang di badan dan lepas sendiri saat armor habis."
+   },
+   {
+    "type": "ADJ",
+    "text": "Armor hanya melindungi badan: tembakan dan pukulan ke dada, perut dan punggung kena armor dulu, sedangkan kepala, tangan dan kaki langsung mengurangi darah. Headshot senjata api 1.5x lebih sakit."
+   },
+   {
+    "type": "ADD",
+    "text": "Kevlar Vest ilegal: arms dealer bisa membuat Kevlar Vest di Black Market dengan /createvest (800 material). Armornya 90, dipakai lewat /vest atau /items."
+   },
+   {
+    "type": "ADJ",
+    "text": "Armored Vest dari armoury polisi sekarang mengisi armor 100 saat dipakai lewat /vest (dulu 50)."
+   },
+   {
+    "type": "ADJ",
+    "text": "Narkoba tidak lagi memberi armor. Armor sekarang hanya dari vest, narkoba punya efek sendiri per jenis."
+   },
+   {
+    "type": "ADD",
+    "text": "Marijuana: stres turun 20 dan darah pulih perlahan selama 30 detik, tapi membuat batuk dan cepat lapar."
+   },
+   {
+    "type": "ADD",
+    "text": "Cocaine: damage ke darah berkurang 20% selama 60 detik. Setelah efeknya habis kamu lemas: stres naik dan haus."
+   },
+   {
+    "type": "ADD",
+    "text": "Heroin: pendarahan berhenti dan darah pulih selama 45 detik, tapi pandangan kabur dan tidak bisa lari."
+   },
+   {
+    "type": "ADJ",
+    "text": "Steroids: pukulan dan senjata tajam lebih sakit selama 60 detik, darah -5 dan stres naik. Sekarang cukup 1 pil."
+   },
+   {
+    "type": "ADD",
+    "text": "Toleransi narkoba: dipakai beruntun dalam 10 menit efeknya melemah (70%, lalu 40%). Pemakaian ke-4 dalam 10 menit membuat overdosis dan pingsan. Hanya satu efek narkoba dalam satu waktu."
+   },
+   {
+    "type": "FIX",
+    "text": "Narkoba sekarang benar-benar butuh level 3 (dulu cukup character story saja)."
+   }
+  ]
+ },
+ {
+  "version": "v1.5.0",
+  "date": "25/11/2026",
+  "items": [
+   {
+    "type": "ADD",
+    "text": "Sidejob baru Pizza Delivery di Well Stacked Pizza Idlewood: naik Pizzaboy, antar 5 pesanan ke rumah pemain. Di rumah tujuan turun dari motor, ketik /takepizza untuk mengambil kotak pizza, lalu bawa ke pintu. Tiap pesanan ada batas waktu, telat = bayaran setengah. Tanpa SIM."
+   },
+   {
+    "type": "ADD",
+    "text": "Sidejob baru Paperboy di depan Unity Station: naik BMX, koran dilempar otomatis saat lewat 10 rumah, lalu kembali ke depot. Tanpa SIM, cocok untuk pemain baru."
+   },
+   {
+    "type": "ADD",
+    "text": "Sidejob baru Lawn Mower di Glen Park: kendarai Mower melewati 12 petak rumput."
+   },
+   {
+    "type": "ADD",
+    "text": "Sidejob baru Electrician di Idlewood (utara Well Stacked Pizza): naik Utility Van, perbaiki 4 tiang lampu jalan rusak yang lokasinya selalu berbeda. Di tiap tiang jawab soal hitung (tambah, kurang, kali) di panel lampu, lalu perbaiki. Jawaban salah = korslet, soal diganti."
+   },
+   {
+    "type": "ADD",
+    "text": "Sidejob baru dimulai seperti Sweeper: naik kendaraan job yang terparkir di depotnya lalu pilih Mulai. Semua ada di /gps > Find Sidejob, bisa dibatalkan dengan /canceljob, jeda kerja terlihat di /delays."
+   },
+   {
+    "type": "ADJ",
+    "text": "Panduan Pemula langkah Kerja sidejob sekarang juga bisa mengarahkan ke Paperboy dan Pizza Delivery."
+   },
+   {
+    "type": "FIX",
+    "text": "Kendaraan sidejob baru (Pizzaboy, BMX, Mower, Utility Van) dan mobil tes DMV tidak lagi kena efek vehicle parts (ban pecah, rem blong, gearbox lambat). Part dan bensinnya selalu penuh."
+   },
+   {
+    "type": "ADJ",
+    "text": "Pizza Delivery, Lawn Mower dan Electrician: setelah tugas terakhir, kendaraan job harus dibawa kembali ke depot (checkpoint merah) dulu, baru upah dibayar. Tidak lagi langsung selesai dan kendaraan hilang di tempat."
+   },
+   {
+    "type": "ADD",
+    "text": "Anti High Ping: ping di atas 500 ms dapat peringatan (dicek tiap 15 detik). Setelah 3 peringatan ping masih tinggi = kick dengan alasan High Ping. Ping kembali normal = peringatan direset."
+   },
+   {
+    "type": "ADJ",
+    "text": "Helm dari Clothes Store tidak lagi dipakai seperti aksesoris biasa: masuk ke /toys tapi hanya terpasang lewat /helmet saat naik motor, dan otomatis lepas saat turun. Belum punya helm = /helmet tidak bisa dipakai, beli dulu di Clothes Store. Mau ganti helm? Hapus di /toys lalu beli yang baru. Posisi helm sudah disesuaikan untuk skin biasa dan skin custom."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.9",
+  "date": "24/11/2026",
+  "items": [
+   {
+    "type": "DEL",
+    "text": "Mapping di Ganton (Grove Complex dan Ganton Complex) dihapus. Bangunan asli GTA di Ganton kembali seperti semula."
+   },
+   {
+    "type": "ADD",
+    "text": "Skin custom baru di toko baju: Bisuma 2 (pilih Skin Custom 0.3.DL). Pemain 0.3.7 melihatnya sebagai skin 60."
+   },
+   {
+    "type": "ADD",
+    "text": "Skin custom faction: LSPD Class C, SFPD Class C dan LSPD Metro (kaos) untuk polisi, LSFD EMS versi LA, SF, LV dan perempuan (dengan atau tanpa stetoskop) untuk medis."
+   },
+   {
+    "type": "ADJ",
+    "text": "/flocker > Locker Skins sekarang ada pilihan Custom Skin (Client 0.3.DL) atau Default Skin (0.3.7). Pemain 0.3.7 melihat skin custom sebagai seragam GTA biasa."
+   },
+   {
+    "type": "ADD",
+    "text": "Cache Classic Chronicles diperbarui dengan semua skin baru. Pasang cache supaya tidak perlu download model saat masuk server."
+   },
+   {
+    "type": "FIX",
+    "text": "Objek modshop tidak lagi tiba-tiba muncul di mobil lain (contoh: mobil Primo dari /starterpack). Objek sisa mobil yang masuk asuransi, garasi atau despawn sekarang ikut terhapus."
+   },
+   {
+    "type": "FIX",
+    "text": "Public farm Flint Range sekarang mencakup seluruh ladang Flint Range. Dulu ladang bagian barat (dekat rumah farm) ditolak dengan pesan \"not in any Public Farm\"."
+   },
+   {
+    "type": "ADJ",
+    "text": "/plant tanpa nama bibit sekarang mengingatkan alurnya: gali lubang dengan /dighole (butuh Shovel), lalu /plant di lubang itu."
+   },
+   {
+    "type": "DEL",
+    "text": "Farm Hoe dihapus dari Retail Store karena tidak terpakai. Untuk menanam, gali tanah dengan /dighole memakai Shovel (/buyshovel). Harga barang lain di toko tidak berubah."
+   },
+   {
+    "type": "DEL",
+    "text": "Skin bersepatu roda (ID 92 dan 99) dihapus dari toko baju dan pilihan pakaian karakter baru."
+   },
+   {
+    "type": "ADD",
+    "text": "Panduan Pemula langkah baru: Buat ID Card di City Hall dengan /createidcard (GPS aktif, +50 EXP). Pemain lama yang belum punya ID Card juga mendapat misi ini."
+   },
+   {
+    "type": "ADJ",
+    "text": "/dighole sekarang memperlihatkan Shovel di tangan dengan gerakan mencangkul. /waterplant memperlihatkan ember di tangan, gerakan menyiram, dan air memercik di tanaman."
+   },
+   {
+    "type": "ADD",
+    "text": "Bar Stress di ketiga HUD (/hudmode). Stres naik kalau terus aktif lebih dari 15 menit tanpa istirahat (jalan, nyetir, kerja), dapat gaji, diserang, ada tembakan di dekat, lapar/haus, tabrakan keras, atau ditangkap polisi."
+   },
+   {
+    "type": "ADD",
+    "text": "Stres turun dengan minum Vodka atau Wine, merokok, latihan GYM, makan/minum, dan istirahat diam di tempat (lebih cepat di rumah sendiri)."
+   },
+   {
+    "type": "ADD",
+    "text": "Efek stres: 70 ke atas layar goyang, 90 ke atas bidikan tidak stabil, 100 tidak bisa lari sampai turun di bawah 80."
+   },
+   {
+    "type": "ADD",
+    "text": "Retail Store sekarang menjual Wine dan Vodka (menggantikan Farm Hoe). Minum lewat /items."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.8",
+  "date": "23/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "Iklan /ad sekarang juga tampil otomatis di Discord channel #ads."
+   },
+   {
+    "type": "Baru",
+    "text": "Semua kode hadiah diklaim lewat /claim -> Voucher: kode giveaway dari Discord #redeem-code dan kode VIP (VIP-xxxxxx) hasil pembelian VIP. 1 akun UCP hanya bisa klaim 1x per kode, kode giveaway punya kuota dan masa berlaku."
+   },
+   {
+    "type": "Baru",
+    "text": "Kode VIP memberi VIP sesuai paket yang dibeli (Gold dan voucher Custom Gate / Exterior Mapping ikut) dan bisa diklaim kapan saja. /giftcode dihapus, kode lama yang belum diklaim tetap bisa dipakai lewat /claim."
+   },
+   {
+    "type": "Fix",
+    "text": "/vip sekarang tampil rapi per baris (dulu semua teks jadi satu baris panjang)."
+   },
+   {
+    "type": "Baru",
+    "text": "Auction properti baru: lelang rumah, bisnis dan private farm dijadwalkan admin, diumumkan In-Game dan di Discord #auction. Lihat daftar lot dan jadwal dengan /listauction."
+   },
+   {
+    "type": "Baru",
+    "text": "Bid dengan /bid atau /bid [jumlah] di Auction Hall (Newbie School). Uang ditahan saat bid dan langsung dikembalikan kalau ada yang menawar lebih tinggi. Setiap bid mengulang hitungan mundur ke 30 detik."
+   },
+   {
+    "type": "Baru",
+    "text": "Pemenang auction otomatis menjadi pemilik properti, walau sedang offline. Hasil lelang dikirim ke Discord #auction."
+   },
+   {
+    "type": "Baru",
+    "text": "Rumah baru punya alamat gaya Amerika, contoh 3761 E Birch St, Ganton, Los Santos, SA 90076. Rumah yang berdekatan ada di jalan yang sama dengan nomor berurutan."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.7",
+  "date": "22/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "Plat nomor baru: /buyplate di SAPD sekarang tinggal pilih kendaraan, platnya masuk ke /items. Pasang sendiri di kendaraanmu dengan /placeplate (ada animasi dan progress bar), jadi kendaraan besar seperti truk tidak perlu dibawa ke kota lagi."
+   },
+   {
+    "type": "Baru",
+    "text": "Plat nomor berlaku 7 hari. Kalau habis, plat dicabut dan harus beli lagi."
+   },
+   {
+    "type": "Baru",
+    "text": "Auto RP (emote otomatis seperti * Nama ... dan /rp) sekarang memakai bahasa Inggris."
+   },
+   {
+    "type": "Baru",
+    "text": "/updatelogs tampil baru: tabel ringkas update versi terbaru, klik untuk membaca detail. Update versi sebelumnya ada di menu Versi lama."
+   },
+   {
+    "type": "Fix",
+    "text": "Layar tidak lagi jadi hitam saat /placeplate, /vm dan menambang. Progress bar-nya sekarang sama dengan bar mekanik (kotak-kotak hijau)."
+   },
+   {
+    "type": "Fix",
+    "text": "Plat yang baru dipasang dengan /placeplate langsung terlihat di kendaraan (sebelumnya masih tertulis NO HAVE)."
+   },
+   {
+    "type": "Fix",
+    "text": "Pet di bahu tidak lagi hilang sendiri beberapa saat setelah muncul. Api saat terbakar dan tas di punggung juga tidak lagi hilang tiba-tiba."
+   },
+   {
+    "type": "Baru",
+    "text": "Toko baju: sekarang ada pilihan Skin GTA (0.3.7) atau Skin Custom (0.3.DL / launcher open.mp). Skin custom pertama: Bisuma. Pemain 0.3.7 tetap bisa main, skin custom terlihat sebagai skin cowboy."
+   },
+   {
+    "type": "Baru",
+    "text": "Mapping LSES, LSPD, City Hall dan Mechanic Center sekarang langsung muncul utuh saat kamu sampai, tidak lagi muncul sedikit-sedikit atau berkedip (pengaturan /maxobject Normal ke atas)."
+   },
+   {
+    "type": "Fix",
+    "text": "Tabrakan kendaraan (menabrak tembok/objek keras, menabrak atau ditabrak kendaraan lain) sekarang benar-benar membuat pusing (shock), mengurangi darah, dan tanpa sabuk pengaman/helm ada peluang patah tulang. Semua penumpang ikut kena. Sabuk pengaman/helm: darah yang hilang setengah dan tidak bisa patah tulang."
+   },
+   {
+    "type": "Baru",
+    "text": "Peternakan Whetstone dibangun ulang jadi Lumber & Supply Depot: gerbang dengan palang otomatis (masuk kiri, keluar kanan), parkiran, lumber yard. /pickcrate sekarang di dalam pagar barrier (crate dibawa jalan kaki dari bay truk), /cargo get GYM di atas dok gudang (kendaraan tidak bisa naik dok), dan /unloadtree bisa langsung dari pickup di bawah shelter bongkar kayu."
+   },
+   {
+    "type": "Baru",
+    "text": "Lumber & Supply Depot direvisi: kayu tidak lagi melayang, palang gerbang lebih panjang dan menyatu dengan pilar, /cargo get GYM di atas dok (bukan di dalam gudang), gudang bongkar kayu, garasi Lumber Dealer dan kantor Lumberjack baru. /unloadtree sekarang hanya di dalam gudang bongkar kayu depot (ada plang BONGKAR KAYU)."
+   },
+   {
+    "type": "Baru",
+    "text": "Admin: titik perintah yang dulu permanen (cargo, crate, seeds shop, sell fish, insurance, bus, dll.) sekarang punya ID dan bisa dipindah: /dynamiclist dan /editdynamic [id]."
+   },
+   {
+    "type": "Baru",
+    "text": "Trucker crate: textdraw Deliver Crate di truk menampilkan jumlah muatan, bar isi dan status (kosong / bisa muat / penuh / membongkar)."
+   },
+   {
+    "type": "Baru",
+    "text": "Tanaman farm punya model sendiri yang berubah tiap tahap tumbuh: Pumpkin, Mushroom, Cucumber, Egg Plant, Cocaine dan Heroin (pemain 0.3.DL / launcher open.mp)."
+   },
+   {
+    "type": "Baru",
+    "text": "Revamp Farmer: /dighole (butuh Shovel, beli /buyshovel), /plant di lubang, /fertilize (pupuk 100 gram, beli /buyfertilizer), /waterplant 3 kali dengan jeda 15 menit, lalu /harvest. Jarak antar tanaman sekarang 1.6 meter."
+   },
+   {
+    "type": "Baru",
+    "text": "Alat panen traktor: bawa Tractor milikmu ke titik Sewa Alat Panen (Flint Range), /rentharvest [jam]. Lewati tanaman yang siap panen, hasilnya jatuh di tanah dan diambil dengan /pickplant. /hitch untuk pasang ulang, /returnharvest untuk mengembalikan."
+   },
+   {
+    "type": "Baru",
+    "text": "Ekonomi baru: dolar kecil yang realistis (makan $3-$9, mobil biasa $5,000-$9,000, rumah kecil $20,000), gaji kerja sekitar $300 per jam. Harga rekomendasi muncul di /bm, dealer, /createhouse, /createbiz dan /pricerec [model]."
+   },
+   {
+    "type": "Baru",
+    "text": "Harga toko job dan biaya hidup disesuaikan (rumah sakit $60, plat $150 per 7 hari, asuransi $200, tol $3, sparepart, bibit, dll.) dan bisa diatur admin di /jobconfig."
+   },
+   {
+    "type": "Baru",
+    "text": "Bonus kerja: semua job punya peluang 50 persen dapat bonus $5-$100 setiap gajian."
+   },
+   {
+    "type": "Baru",
+    "text": "Pajak mingguan otomatis setiap Senin 00:00 WIB dari saldo bank (0.5 persen harga rumah, kendaraan pribadi dan bisnis), tercatat Tax from Government. Info saat login dan /tax."
+   },
+   {
+    "type": "Fix",
+    "text": "Harga Oil Gearbox, Tire Set, Repair Kit, Tool Box, asuransi dan denda bus sekarang sesuai yang tertulis; edit harga dealer membaca dolar (dulu 100 kali lebih murah)."
+   },
+   {
+    "type": "Baru",
+    "text": "VIP baru: Classic, Premium, Elite dan Legend, dijual 7 / 30 / 60 hari (tidak ada lagi permanen / tahunan). Gold sebanding lama paket. Nama VIP berwarna emas di TAB dan ada tag [Classic] / [Premium] / [Elite] / [Legend] di atas kepala dan chat OOC. Lihat /vip."
+   },
+   {
+    "type": "Fix",
+    "text": "VIP Legend sekarang juga bisa punya job kedua (dulu hanya Professional). Menu /vip sekarang sesuai keuntungan yang sebenarnya."
+   },
+   {
+    "type": "Baru",
+    "text": "Anggota faction, mechanic dan taxi yang sedang duty tidak lagi berwarna di TAB (mencegah metagaming). Lihat jumlah yang bertugas dengan /faction."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.6",
+  "date": "20/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "/starterpack sekarang memberi uang $1,500.00 (dulu $50.00), VIP Advanced Donator 7 hari, dan mobil Primo yang muncul di samping pemain. Mobil Primo ini tanpa asuransi: kalau hancur, mobil hilang permanen (asuransi bisa dibeli di Insurance Center). Klaim di luar ruangan. Menu Starterpack di /claim ikut sama."
+   },
+   {
+    "type": "Baru",
+    "text": "Saat mengemudikan kendaraan pribadi yang tidak punya asuransi, muncul peringatan di chat bahwa kendaraan akan hilang permanen kalau hancur."
+   },
+   {
+    "type": "Fix",
+    "text": "Setelah membuat karakter baru, nama karakter langsung muncul di ruang pilih karakter. Dulu harus tekan Create lagi lalu Back baru muncul."
+   },
+   {
+    "type": "Fix",
+    "text": "Hadiah login harian, misi harian dan Panduan Pemula tidak muncul lagi saat karakter baru masih memilih gender/skin. Sekarang muncul setelah karakter spawn."
+   },
+   {
+    "type": "Baru",
+    "text": "Panduan Pemula baru: klaim /starterpack, beli HP, kerja sidejob terdekat sampai dapat gaji pertama (GPS ke Bus/Sweeper/Trashmaster/Package Sorter/Cargo Unloader terdekat), ambil gaji di bank (/paycheck), lalu buat SIM di DMV (/drivingtest, GPS aktif). Tidak lagi disuruh /takejob. Total hadiah tetap 500 EXP."
+   },
+   {
+    "type": "Baru",
+    "text": "Ikon kotak kuning gerbang tol di map/radar dihapus. Gerbang tol tetap berfungsi seperti biasa."
+   },
+   {
+    "type": "Baru",
+    "text": "Warna garis GPS di radar sekarang merah (dulu ungu)."
+   },
+   {
+    "type": "Fix",
+    "text": "Masuk/keluar interior pakai kendaraan (contoh basement) tidak lagi bikin kendaraan amblas ke tanah atau tembus lantai. Mapping di tujuan dimuat dulu dan kendaraan diam sebentar (1,5 detik)."
+   },
+   {
+    "type": "Fix",
+    "text": "Penumpang yang ikut keluar interior bersama kendaraan sekarang ikut keluar dengan benar. Dulu penumpang masih tertinggal di interior/world dalam walau kendaraannya sudah di luar."
+   },
+   {
+    "type": "Fix",
+    "text": "Kotak Panduan Pemula digeser sedikit ke bawah supaya tidak menutupi bar THIRST di CCRP HUD V1."
+   },
+   {
+    "type": "Baru",
+    "text": "Panduan Pemula langkah \"Ambil gaji\": pemain baru bisa langsung /paycheck sekali tanpa menunggu 1 jam, supaya bisa lanjut ke langkah berikutnya. Paycheck berikutnya kembali normal (1 jam)."
+   },
+   {
+    "type": "Baru",
+    "text": "Tulisan [Bank Commands] di dalam bank sekarang juga menampilkan /upgradecard (upgrade kartu bank) dan /resetpin (reset PIN M-Banking)."
+   },
+   {
+    "type": "Baru",
+    "text": "/map dihapus. Untuk navigasi pakai /gps (butuh GPS Device dari Toko Elektronik), atau aplikasi MAPS di /phone untuk tempat terdekat."
+   },
+   {
+    "type": "Baru",
+    "text": "Menu /gps dirapikan jadi 6 grup: Lokasi Saya, Pekerjaan, Belanja & Kendaraan, Layanan Umum, Industri & Gudang, Properti. Pilih grup dulu, lalu tempatnya. Menu \"Lainnya\" dihapus, isinya masuk ke grup. Cargo hanya tampil untuk job Trucker, Tree hanya untuk job Lumberjack."
+   },
+   {
+    "type": "Baru",
+    "text": "Item GPS System dihapus dari game: tidak dijual lagi di Toko Elektronik, dan GPS System yang sudah dimiliki pemain (tas, bagasi, rumah, flat, apartemen, barang jatuh) dihapus otomatis. /gps sekarang bisa dipakai semua orang tanpa item, sebagai jalan pintas MAPS di /phone."
+   },
+   {
+    "type": "Baru",
+    "text": "Pasang mods (spoiler, hood, bumper, knalpot, dll.), stereo, hydraulic, NOS, velg, neon, lepas mods/paintjob dan Vehicle Parts (oli, radiator, gearbox, ban, aki, kampas rem) sekarang butuh 10 detik dengan progress bar mekanik, sama seperti repair. Batal kalau masuk kendaraan atau menjauh dari kendaraan."
+   },
+   {
+    "type": "Fix",
+    "text": "Velg: komponen baru dipotong setelah velg terpasang. Dulu 70 komponen langsung hilang saat menu velg dibuka walaupun batal. Lepas mods sekarang mengecek 50 komponen dulu."
+   },
+   {
+    "type": "Baru",
+    "text": "/vm (Mechanic Menu): mekanik sekarang menghadap kendaraan dan memutar animasi memeriksa, pemain sekitar melihat \"* Nama memeriksa kondisi kendaraan di dekatnya.\""
+   },
+   {
+    "type": "Fix",
+    "text": "Keluar/masuk interior pakai kendaraan sekarang memuat mapping tujuan dulu (tulisan \"Memuat lokasi...\" 1,5 detik), baru kendaraan dipindah. Tidak terjun/amblas lagi, dan bus atau kendaraan lain di sekitar (contoh Unity Station) tidak ikut jatuh/terbalik."
+   },
+   {
+    "type": "Baru",
+    "text": "Tempat spawn pemain baru pindah ke Unity Station. Tulisan Selamat Datang + /starterpack ikut pindah ke depan spawn. Spawn lama di Market Station dihapus."
+   },
+   {
+    "type": "Baru",
+    "text": "Semua titik rental (/rentveh) dan mobil sewa dihapus, akan diatur ulang oleh admin."
+   },
+   {
+    "type": "Baru",
+    "text": "Layar pilih karakter baru di Santa Maria Pier saat senja: daftar 3 slot di kiri (foto skin, nama, pekerjaan, level), karakter berdiri di kanan dengan nama besar dan info Level, Jam main, Uang, Pekerjaan, Login terakhir. Setiap ganti slot kamera meluncur mendekat dan karakter bergerak (lihat jam, meregangkan badan atau garuk kepala). Logo \"Classic\" berwarna krem-oranye dengan huruf oldschool. Ada tombol Keluar dari server, dan ESC tidak lagi membuat layar tidak bisa diklik."
+   },
+   {
+    "type": "Fix",
+    "text": "Ruangan pilih karakter lama dihapus (tidak ada lagi jatuh tembus ruangan saat memilih karakter)."
+   },
+   {
+    "type": "Fix",
+    "text": "Karakter di layar pilih karakter sekarang benar-benar bergerak: lihat jam, meregangkan badan, menoleh kiri-kanan, pindah tumpuan dan garuk kepala bergantian, di antaranya bernapas santai. Dulu karakter diam saja."
+   },
+   {
+    "type": "Baru",
+    "text": "Tampilan pilih karakter dirapikan: menu pindah ke kanan dengan gaya menu pause GTA SA (nomor slot besar, nama, pekerjaan dan level), nama karakter dan info di bawah karakter, chat dibersihkan supaya tidak menutupi layar. Slot kosong: kamera berpaling ke laut senja."
+   },
+   {
+    "type": "Fix",
+    "text": "Masuk/keluar interior pakai kendaraan tidak lagi melempar pemain keluar dari kendaraan, memindahkan pemain ke world yang berbeda dengan kendaraannya, atau memunculkan peringatan \"vehicle teleport hack\". Kendaraan ditahan sebentar di tujuan sampai lantai termuat."
+   },
+   {
+    "type": "Fix",
+    "text": "Bus sidejob di Unity Station (juga Sweeper, Trashmaster dan Forklift) tidak lagi bergeser, terbalik atau naik ke atap halte saat ada pemain datang. Kalau di layar seseorang kendaraan itu terlihat bergeser, posisinya otomatis dikembalikan."
+   },
+   {
+    "type": "Baru",
+    "text": "M-Banking (/phone > Bank) punya menu baru \"Riwayat transaksi\": 20 transaksi terakhir dengan waktu, keterangan (setor, tarik, tarik ATM, transfer ke/dari siapa, paycheck, upgrade kartu, pembayaran kartu, uang masuk), jumlah dan saldo setelahnya. Riwayat disimpan 60 hari."
+   },
+   {
+    "type": "Fix",
+    "text": "Mapping tidak berkedip lagi saat lewat area padat (LSPD, Mechanic Center, City Hall, LSES, Ganton, Idlewood, dll.). Dulu di area itu ada 860 sampai 2.600 objek yang mau tampil sekaligus padahal batasnya 700, jadi objek terus ditukar dan terlihat kedip/belum ter-render. Jarak muncul tiap objek sekarang disesuaikan kepadatan area: di area padat objek kecil muncul lebih dekat, bangunan besar tetap terlihat dari jauh. Bentuk mapping tidak berubah."
+   },
+   {
+    "type": "Baru",
+    "text": "Setting /maxobject diperbarui: Potato 400 objek (jarak 60%), Low 600 (80%), Normal 900 (100%, disarankan), High 920 (105%), Stonks 950 (106%). Dulu Stonks malah bikin mapping makin sering kedip."
+   },
+   {
+    "type": "Baru",
+    "text": "Pembersihan server: 39 file kode sisa GM lama yang tidak pernah dipakai dihapus, dan 4 objek mapping nyasar di luar peta dihapus. Tidak ada fitur yang berubah."
+   },
+   {
+    "type": "Baru",
+    "text": "Trucker punya pekerjaan baru yang selalu tersedia: angkut crate kayu dari Lumber Yard (Flint County) ke Ocean Docks. Ambil crate dengan /pickcrate atau tekan N, masukkan ke truk dengan /loadcrate atau N, lalu /unloadcrate dari dalam truk di Ocean Docks dan tunggu progress bar. Gaji per crate masuk /salary. Muatan: Benson 10, Mule 12, Yankee 15, Flatbed 20 crate. Lokasi ada di /gps > Pekerjaan (khusus trucker). Cargo restock bisnis tetap jalan seperti biasa."
+   },
+   {
+    "type": "Baru",
+    "text": "Trucker Crate: tumpukan crate pindah ke pinggir jalan masuk Lumber Yard Flint (tidak di dalam bangunan lagi, truk bisa parkir di sebelahnya). Titik /unloadcrate pindah ke dalam gudang Ocean Docks. Ikon kedua titik sekarang crate kayu, bukan \"i\"."
+   },
+   {
+    "type": "Baru",
+    "text": "Trucker Crate sekarang punya jeda 15 menit setelah bongkar (tidak bisa ambil atau bongkar crate lagi sampai jeda habis, relog tidak menghapus jeda). Sisa jeda terlihat di /delays. Setelah bongkar tidak lagi otomatis disuruh balik ke Lumber Yard. Pesan selesai menampilkan gaji dan EXP yang didapat."
+   },
+   {
+    "type": "Baru",
+    "text": "Sistem skill job baru: /skill (atau /skills). Setiap kerjaan yang selesai memberi poin skill, poin menaikkan level 1-5, dan tiap level membuka kerjaan baru serta bonus gaji +5% per level (Lv 5 = +20%). Semua pemain mulai dari Level 1. Tahap ini: Trucker. Lumberjack, Farmer, Mechanic dan Taxi menyusul."
+   },
+   {
+    "type": "Baru",
+    "text": "Skill Trucker: 1 poin per crate dibongkar, 5 poin per cargo bisnis, 15 poin per hauling. Lv 1 crate pakai Benson & Mule + cargo bisnis, Lv 2 (150 poin) crate pakai Yankee & Flatbed, Lv 3 (400) /hauling rute di bawah 4 km, Lv 4 (900) semua rute hauling termasuk jarak jauh, Lv 5 (1.800) jeda crate 10 menit. Hauling sekarang butuh skill Trucker Level 3."
+   },
+   {
+    "type": "Baru",
+    "text": "/skill sekarang menampilkan semua job skill (Trucker, Lumberjack, Farmer, Mechanic, Taxi). Klik salah satu job untuk melihat benefit tiap level: poin yang dibutuhkan, bonus gaji, dan kerjaan yang terbuka, plus cara mendapat poinnya. Job yang belum tersambung ditandai \"segera hadir\"."
+   },
+   {
+    "type": "Baru",
+    "text": "Titik /pickcrate Trucker Crate dipindah ke depan gudang Lumber Yard."
+   },
+   {
+    "type": "Baru",
+    "text": "BBM kendaraan sekarang lebih realistis: dihitung per kilometer dan makin boros untuk kendaraan berat serta di atas 100 km/jam. Mesin menyala tanpa jalan juga memakai BBM. Mobil biasa sekitar 40 km per tangki, motor sekitar 55 km, truk (Benson, Mule, dll) sekitar 20 km."
+   },
+   {
+    "type": "Baru",
+    "text": "/refuel sekarang memilih jenis BBM sendiri: Bensin Regular, Bensin Premium, atau Solar (Diesel). Yang cocok untuk kendaraanmu ditandai (Recommended). Harga berbeda: Premium dan Diesel lebih mahal dari Regular."
+   },
+   {
+    "type": "Baru",
+    "text": "Mobil sport / mewah (Infernus, Cheetah, Turismo, Bullet, Sultan, Elegy, Jester, Banshee, Super GT, NRG-500, FCR-900, dll) butuh Bensin Premium. Diisi Regular tetap jalan tapi BBM 30% lebih boros sampai diisi Premium lagi."
+   },
+   {
+    "type": "Baru",
+    "text": "Salah isi BBM (solar ke mobil bensin, atau bensin ke kendaraan diesel): mesin rusak (darah kendaraan -300) dan BBM terkuras habis. Isi ulang dengan BBM yang benar dan panggil Mechanic."
+   },
+   {
+    "type": "Fix",
+    "text": "Pemilik SPBU sekarang bisa mengatur harga BBM sendiri di /bm > Product Menu > \"BBM Regular (per 2 liter)\" (maksimal $5.00). Sebelumnya harga BBM ikut harga Cigarettes. SPBU yang belum mengatur memakai $1.00. Premium dan Diesel mengikuti persen dari harga ini."
+   },
+   {
+    "type": "Baru",
+    "text": "Sidejob Bus sekarang memakai /startjobbus di titik Bus Sidejob Unity Station: bus muncul untukmu dan langsung jalan, lalu hilang saat selesai atau batal. Tidak ada lagi bus parkir yang tergeser / melayang. Maksimal 4 bus jalan bersamaan, bus orang lain tidak bisa dinaiki."
+   },
+   {
+    "type": "Baru",
+    "text": "Label pompa SPBU sekarang berbahasa Indonesia dan sesuai jenis BBM baru: stok Bensin (Regular & Premium) dan Solar (Diesel). Label hanya terlihat dari dekat supaya pompa yang berdempetan tidak saling menumpuk."
+   },
+   {
+    "type": "Baru",
+    "text": "Titik /startjobbus dipindah ke depan bangku Unity Station. Bus muncul di 2 titik keluar yang bergantian, jadi kalau 2 orang mulai bareng busnya tidak tabrakan. Label depot sekarang menampilkan jumlah bus terpakai (contoh 1/4), dan kalau penuh muncul \"Bus terpakai semua, harap menunggu\"."
+   },
+   {
+    "type": "Baru",
+    "text": "Kendaraan sidejob (Bus, Sweeper, Forklift, Trashmaster) sekarang tidak kena efek Vehicle Parts (kampas rem, ban, oli, aki, dll selalu 100%) dan BBM-nya selalu penuh. Sidejob tidak perlu servis atau isi bensin."
+   },
+   {
+    "type": "Baru",
+    "text": "Memukul kendaraan dengan tangan kosong sekarang berisiko: 50% tangan kananmu luka (tampil \"Bleeding\" di bagian Right Arm pada /health) dan kamu mengalami pendarahan. Ini untuk mencegah pemain rusuh memukuli mobil orang lain."
+   },
+   {
+    "type": "Baru",
+    "text": "/vm (Mechanic Menu) sekarang tidak langsung membuka menu: mekanik memeriksa kendaraan dulu dengan animasi lihat-lihat dan progress bar \"Memeriksa kendaraan...\" (~3 detik), baru menu muncul. Menjauh dari kendaraan di tengah pemeriksaan = batal."
+   },
+   {
+    "type": "Baru",
+    "text": "/hood sekarang bisa dipakai dari luar kendaraan: siapa saja (mekanik, teman, dll) yang berdiri di dekat kendaraan bisa buka / tutup kap mesin. Dari dalam tetap hanya driver."
+   },
+   {
+    "type": "Baru",
+    "text": "/help baru: daftar kategori dengan jumlah perintah, klik kategori untuk tabel Perintah | Fungsi, lalu Kembali. Tidak lagi spam chat. Isi dilengkapi (Pemula, Kesehatan, Sidejob Bus / Sweeper / Forklift / Miner / Sorting, /skill, /vm, /hood, /refuel, /transfer, dll). Kategori Pekerjaan dan Faksi menyesuaikan job dan faksimu."
+   },
+   {
+    "type": "Baru",
+    "text": "Server pindah dari SA-MP 0.3.7 ke open.mp 1.6.7. Client 0.3.7 dan 0.3.DL tetap bisa masuk tanpa plugin tambahan."
+   },
+   {
+    "type": "Fix",
+    "text": "Di open.mp pemain langsung ter-kick beberapa detik setelah layar login muncul (sebelum sempat isi password)."
+   },
+   {
+    "type": "Baru",
+    "text": "Keamanan: password akun dan PIN M-Banking sekarang disimpan dengan bcrypt (jauh lebih sulit dibobol). Akun lama tetap bisa login dengan password yang sama dan otomatis ikut pindah ke bcrypt."
+   },
+   {
+    "type": "Fix",
+    "text": "Fix open.mp: server tidak lagi macet (jam berhenti, command tidak jalan) dan pemain tidak lagi gagal masuk di \"Joining the game\"."
+   },
+   {
+    "type": "Fix",
+    "text": "Mobil pribadi yang diparkir bersebelahan tidak lagi \"hilang\" (dipindah ke virtual world lain karena dianggap bertumpuk). Mobil yang sudah terlanjur hilang bisa diambil lagi dengan /v unstuck di dekat tempat parkirnya."
+   },
+   {
+    "type": "Baru",
+    "text": "Daftar UCP sekarang lewat panel #daftar-ucp di Discord (tombol Daftar UCP). Kode verifikasi saat registrasi di game dilihat di Discord lewat tombol Cek UCP Saya, bukan email lagi."
+   },
+   {
+    "type": "Fix",
+    "text": "Chat sendiri tidak lagi muncul dua kali di layar pengirim."
+   },
+   {
+    "type": "Baru",
+    "text": "/canceljob untuk membatalkan sidejob yang sedang dikerjakan (Bus, Sweeper, Trashmaster, Forklift/Unloader, Miner, Package Sorter). Progres dan gaji pekerjaan itu hangus, jeda kerja mengikuti jeda keluar job."
+   },
+   {
+    "type": "Baru",
+    "text": "Cuaca otomatis sekarang selalu cerah (tanpa hujan, kabut, mendung). Cuaca lain hanya lewat admin /setweather."
+   },
+   {
+    "type": "Baru",
+    "text": "Minuman Monster di toko retail (minimal $50): energi +20 dan 5 menit tidak mudah capek, juga mempercepat pulih shock."
+   },
+   {
+    "type": "Baru",
+    "text": "Shock: tabrakan (tanpa sabuk) atau tertabrak kendaraan membuat layar goyang 1 menit. Minum air (-20 detik) atau Monster (-30 detik) untuk cepat pulih."
+   },
+   {
+    "type": "Baru",
+    "text": "Saat shock karena tabrakan / tertabrak ada 35 persen peluang patah tulang (Broken Bone) di lengan atau kaki."
+   },
+   {
+    "type": "Baru",
+    "text": "Terbakar: kena api (kebakaran, molotov, flamethrower) membuat badan terbakar, HP -1 per detik selama 10 detik. Padam kalau berenang di air atau disemprot APAR."
+   },
+   {
+    "type": "Baru",
+    "text": "Pet burung beo (merah / hijau) di bahu, dibeli di bisnis baru Pet Shop. Beri makan Pet Food tiap 4 jam untuk menaikkan kedekatan (+1 sampai +5, maksimal 100). Kedekatan 10 ke atas: pet ikut membawakan buah saat petik forager (+3, sampai +10 di kedekatan 100). Lupa memberi makan lebih dari 24 jam: kedekatan turun; lebih dari 3 hari: pet kabur. Kelola lewat /pet."
+   },
+   {
+    "type": "Baru",
+    "text": "/updatelogs: lihat daftar update server per versi langsung di dalam game."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.5",
+  "date": "19/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "Aplikasi MAPS di /phone (menggantikan ikon SHARE): ATM, bank, rumah sakit, SPBU, job dan dealer terdekat dengan jaraknya, sekali tap langsung GPS line. Lokasi tersimpan, semua tempat dan bagikan lokasi ada di dalam MAPS. Tidak butuh item GPS System."
+   },
+   {
+    "type": "Baru",
+    "text": "Panduan Pemula untuk karakter baru: 5 langkah (starter pack, beli HP, ambil job, kerja pertama, ambil gaji) dengan GPS otomatis, total hadiah 500 EXP (pas level 2). /panduan untuk melihat langkah, /panduan off untuk menyembunyikan."
+   },
+   {
+    "type": "Baru",
+    "text": "EXP untuk Taxi (perjalanan minimal 500 m), Mechanic (repair/upgrade/respray kendaraan orang lain), Food Vendor (makanan dibeli pemain lain) dan Builder (ditugaskan pemilik rumah). Ada jeda supaya tidak bisa di-farm. Atur di /jobconfig > UMUM > Job Layanan."
+   },
+   {
+    "type": "Baru",
+    "text": "Uang baru dari job dan gaji dicatat ke log ekonomi (disimpan 30 hari) untuk /economy. Uang pemain tidak berubah."
+   },
+   {
+    "type": "Baru",
+    "text": "Banner Natal & Tahun Baru di atas layar menggantikan watermark sampai 7 Januari 2027: \"Classic Chronicles\", \"Roleplay Community\", \"Happy New Year & Merry Christmas\" dengan salju. Setelah itu watermark biasa kembali otomatis."
+   },
+   {
+    "type": "Fix",
+    "text": "Tol: bayar dulu baru gerbang terbuka. Uang tunai kurang = gerbang tidak terbuka dan tidak dipotong (dulu tetap dipotong sampai minus). Menahan H tidak lagi membayar dua kali."
+   },
+   {
+    "type": "Fix",
+    "text": "Teks uang disamakan dengan uang yang benar-benar dipotong/diterima: jual cargo (dulu $500 untuk $5.00), harga pompa bensin dan kode hadiah (dulu \"$$\")."
+   },
+   {
+    "type": "Fix",
+    "text": "Event Jetpack: pemenang dulu mendapat hadiah berkali-kali dan peserta lain tidak dapat apa-apa. Sekarang pemenang 1x hadiah, peserta dapat bonus $1.00 sesuai teks."
+   },
+   {
+    "type": "Fix",
+    "text": "Selesai recovery di rumah sakit langsung muncul di depan LSES (All Saints), bukan di interior tanpa pintu keluar. Biaya rumah sakit masuk ke satu faksi medis saja."
+   },
+   {
+    "type": "Baru",
+    "text": "Progress bar mekanik gaya retro: 10 kotak hijau, persen dan sisa komponen saat repair mesin/body/ban, paintjob, upgrade dan respray (menggantikan teks \"Waiting for repairing progress\")."
+   },
+   {
+    "type": "Baru",
+    "text": "Langit di game mengikuti suasana WIB: jam 18:30 sudah malam gelap, 05:00-06:00 subuh, siang tetap terang. Jam langit bergerak tiap menit sehingga senja berganti halus. Jam di HUD tetap jam asli. Admin: /settime [0-23], /settime -1 untuk kembali otomatis."
+   },
+   {
+    "type": "Baru",
+    "text": "Hadiah login harian: login tiap hari dapat uang dan EXP yang naik sampai Hari 7 ($5 sampai $50, total $132.50 + 280 EXP seminggu). Sekali per 24 jam per akun, lewat 48 jam kembali ke Hari 1."
+   },
+   {
+    "type": "Baru",
+    "text": "Misi harian (/misi): 3 misi per hari (main 1 jam + 2 acak dari job yang ada), tiap misi $10 + 50 EXP, semua selesai bonus $20 + 100 EXP. Bisa ganti misi 1x sehari, reset 00:00 WIB."
+   },
+   {
+    "type": "Baru",
+    "text": "Pencapaian dan gelar (/pencapaian): 14 pencapaian (kerja, login beruntun, level, jam main, rumah, kendaraan) dengan hadiah EXP/uang. Gelar yang dipilih tampil di /stats."
+   },
+   {
+    "type": "Baru",
+    "text": "Dokter NPC di dalam LSES: Dr. Moch. Bisma Prasetya, M.D. Tekan Y atau /berobat, bayar $150 untuk darah penuh dan sembuh sakit kepala, demam, batuk. Selalu melayani walau ada EMS (EMS lebih murah)."
+   },
+   {
+    "type": "Baru",
+    "text": "Tampilan baru /stats: dialog rapi per bagian (Karakter, Akun, Kesehatan) dengan level dan gelar di judul."
+   },
+   {
+    "type": "Baru",
+    "text": "Tampilan baru /items: uang tunai di baris pertama, setiap barang diberi jenis (Makanan, Elektronik, Kerja, Senjata, dan lainnya)."
+   },
+   {
+    "type": "Baru",
+    "text": "Kategori \"Tas\" di toko baju: Ransel Gunung, Ransel Parasut, Parasut, Tas Duffel, Karung Uang, Tas Kerja, Koper, Kotak P3K. Setelah beli langsung terpasang di punggung/tangan, bisa diatur lewat /toys."
+   },
+   {
+    "type": "Baru",
+    "text": "Sistem berat barang: tanpa tas cuma bisa bawa 15 kg, tas yang sedang dipakai menaikkan kapasitas sampai 35 kg (Tas Duffel). /items menampilkan berat tiap barang dan total. Barang yang sudah dibawa tidak hilang."
+   },
+   {
+    "type": "Baru",
+    "text": "Bagasi kendaraan dibatasi berat dan jumlah senjata: mobil kecil 25 kg/1 senjata, sedan 40 kg/2, SUV/pickup 70 kg/2, van/truk 120 kg/3. Isi bagasi lama tidak dihapus."
+   },
+   {
+    "type": "Fix",
+    "text": "Menyimpan barang ke bagasi yang penuh tidak lagi menghilangkan barang (dulu barang terhapus dari tas walau gagal masuk bagasi)."
+   },
+   {
+    "type": "Baru",
+    "text": "Mapping lebih ringan di HP: jarak muncul objek disesuaikan (properti kecil 150 m, bangunan 250 m, interior 100 m, dulu 300 m sampai 5,5 km), 405 objek dobel yang bikin tekstur berkedip dihapus. Bentuk mapping tidak berubah."
+   },
+   {
+    "type": "Fix",
+    "text": "Pengaturan streamer (Potato sampai Stonks) tidak lagi melebihi batas 1000 objek SA-MP. Stonks dulu 5000 objek dan jarak 6x, sekarang 900 objek dan 1.5x."
+   },
+   {
+    "type": "Fix",
+    "text": "Efek kampas rem (Brake Pads) diperbaiki: kendaraan tidak lagi maju sendiri saat direm atau mundur makin cepat. Di bawah 50% rem makin lemah, di 0% rem (termasuk rem tangan/spasi) hampir blong. Rajin ganti kampas di bengkel."
+   },
+   {
+    "type": "Fix",
+    "text": "Hadiah login harian tidak bisa lagi diklaim berulang setiap login. Sekarang hadiah baru bisa diambil 24 jam setelah klaim terakhir, dan kalau lewat 48 jam kembali ke Hari 1."
+   },
+   {
+    "type": "Fix",
+    "text": "Progres misi harian sekarang tersimpan. Sebelumnya misi kembali dari awal setelah relog dan hadiahnya bisa diklaim lagi."
+   },
+   {
+    "type": "Fix",
+    "text": "/phone di PC tidak pecah lagi: sudut HP sudah bulat rapi dan bentuk ikon aplikasi pas di dalam lingkarannya."
+   },
+   {
+    "type": "Fix",
+    "text": "Judul /items tidak terpotong lagi (nama karakter dihapus dari judul, sisa slot dan berat tetap tampil)."
+   },
+   {
+    "type": "Fix",
+    "text": "Setelah memilih karakter tidak lagi terkena kick \"Teleport Hack\" atau balik ke ruang pilih karakter. Anti-cheat baru aktif lagi setelah karakter benar-benar muncul, dan karakter tidak bisa jatuh tembus lantai di ruang pilih karakter."
+   },
+   {
+    "type": "Baru",
+    "text": "Ikon pickup sekarang sesuai fungsinya, tidak lagi \"i\" kuning semua: Seeds Shop/kebun tanaman, ambil pil = pil, jual ikan = ikan, pancing = joran, bank = dolar, mekanik/workshop = kunci pas, garasi/rental/dealer = kunci, job = koper, armoury = rompi, locker = baju, sampah = kantong sampah, sorting/delivery = kardus, tambang = emas, black market/rob = tengkorak, properti = rumah, dan lainnya."
+   },
+   {
+    "type": "Fix",
+    "text": "Angka pengurangan uang di HUD (di bawah uang GTA) sekarang benar. Dulu bayar tol $0.25 tampil \"-$1.75\" dan beli makanan $0.10 tampil \"-$1.90\" walau uang yang dipotong sudah benar. Semua teks uang negatif ikut benar."
+   },
+   {
+    "type": "Fix",
+    "text": "Pesan chat yang panjang tidak terpotong lagi (contoh: pesan gaji Sweeper/Bus berhenti di \"{00FF\"). Pesan lebih dari 1 baris otomatis dilanjutkan ke baris berikutnya dengan \"...\"."
+   },
+   {
+    "type": "Fix",
+    "text": "Label, query database dan teks lain yang lebih dari 127 huruf tidak terpotong lagi (termasuk simpan/hapus senjata di rumah, apartemen dan flat, dan posisi struktur flat)."
+   },
+   {
+    "type": "Fix",
+    "text": "Harga yang ditulis disamakan dengan uang yang benar-benar dipotong: bibit petani ($1.45/$2.30/$1.80/$1.20, dulu tertulis $145 dst.), bibit di Drug Factory ($20/$25/$30, dulu $2000 dst.), asuransi $3.00 (dulu $300), Driving Test $3.00 dan perpanjang SIM $2.00 (dulu $75/$50), KTP $3.00 (dulu $250), plat nomor $5.00 (dulu $250), rak senjata $10.00 (dulu $1,000), komponen $0.01, material $0.10, mod kendaraan $1.00/$0.10, chainsaw $2.00, harga kayu sesuai /jobconfig, brankas rob minimal $50.00, kargo bisnis $0.50-$4.00."
+   },
+   {
+    "type": "Fix",
+    "text": "Pesan sambutan karakter baru menampilkan uang saku dan saldo bank yang sebenarnya (dulu selalu tertulis $250)."
+   },
+   {
+    "type": "Fix",
+    "text": "Beli umpan pancing: masukkan uang dalam dolar.sen (contoh 0.10 = 20 umpan), harga tetap 2 umpan per $0.01. Dulu tertulis \"$1\" tapi angka yang diketik dihitung sebagai sen."
+   },
+   {
+    "type": "Baru",
+    "text": "Semua perintah yang meminta harga/uang sekarang diketik dalam DOLAR, tidak perlu lagi menambah dua angka nol. Bisa 500000, 1500.50, $500,000, 500k atau 1.5m (contoh /createbiz 1 500k = $500,000.00). Berlaku untuk /createbiz, /editbiz, /createhouse, /edithouse, /sell dan /give (rumah, bisnis, furnstore, flat), /v sell, /pay, /givecash, /tirenmoney, /voucher, /creategiftcode, /locktire, /tdeposit, /twithdraw, /givecarlic, /createrentcar, /editcar rentprice, /creategarage, /editgarage, /garage sell, /addfurnstore, /editfurnstore, /farm create/price, /apartroom create/price, /flatroommenu create/price. Maksimal $20,000,000."
+   },
+   {
+    "type": "Fix",
+    "text": "Perintah uang di atas menolak angka minus dan tulisan yang salah (dulu /givecash, /createbiz, /voucher dan lainnya bisa menerima angka minus)."
+   },
+   {
+    "type": "Fix",
+    "text": "/bm > Sell Product Price (tawaran per kargo) diketik dalam dolar seperti menu /bm lainnya, contoh 2.50 = $2.50 (dulu harus 250). Batas tetap $0.50 - $4.00."
+   },
+   {
+    "type": "Baru",
+    "text": "HUD baru \"CCRP HUD V1\" di /hudmode (pilihan ke-3), gaya HUD asli GTA SA: CASH dengan format $73.35 (uang GTA di pojok kanan atas dalam sen), bar HUNGER dan THIRST, peringatan \"KAMU HAUS\" saat haus di bawah 25%. Di kendaraan: nama kendaraan, kecepatan, bar FUEL dan BODY (hijau/oranye/merah), baris TEMP / OIL / BAT / BRAKE."
+   },
+   {
+    "type": "Baru",
+    "text": "Kondisi kampas rem (BRAKE) tampil di semua HUD (Minimalist, Classic, CCRP HUD V1): hijau 50% ke atas, kuning di bawah 50% (rem mulai lemah), merah di bawah 20% (hampir blong)."
+   },
+   {
+    "type": "Fix",
+    "text": "Bar bensin di HUD Minimalist dan Classic sekarang bergerak sesuai isi tangki (dulu selalu penuh)."
+   },
+   {
+    "type": "Fix",
+    "text": "Ganti HUD / naik-turun kendaraan tidak lagi bisa ikut menghapus textdraw lain (contoh HP atau panduan pemula hilang)."
+   },
+   {
+    "type": "Fix",
+    "text": "Efek kampas rem aus tidak lagi bikin kendaraan tersendat atau terasa maju sendiri saat direm. Kampas di bawah 50% = jarak berhenti lebih panjang dengan halus (kampas 0% sekitar 2x lebih jauh), di bawah ~10 km/jam rem tetap bekerja supaya kendaraan bisa berhenti."
+   },
+   {
+    "type": "Baru",
+    "text": "BRAKE di HUD Minimalist pindah ke baris \"Speed:\" (kiri), di HUD Classic ke kanan atas kotak sejajar MPH, supaya tidak menabrak elemen lain. CCRP HUD V1: TEMP | OIL | BAT | BRAKE diberi pemisah."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.4",
+  "date": "19/11/2026",
+  "items": [
+   {
+    "type": "Fix",
+    "text": "GPS line sekarang benar-benar muncul: rute dihitung langsung (1-3 ms) tanpa menunggu callback plugin yang di hosting tidak pernah datang (\"Menghitung: 1\" selamanya)."
+   },
+   {
+    "type": "Fix",
+    "text": "Rute yang gagal tidak dicari ulang tiap 3 detik, hanya setelah pemain bergerak 60 meter."
+   },
+   {
+    "type": "Baru",
+    "text": "GPS line sekarang berupa garis ungu yang menyambung seperti GPS GTA V (bukan kotak-kotak), digambar sekitar 700 meter di depan pemain."
+   },
+   {
+    "type": "Baru",
+    "text": "GPS line ikut bergerak real-time seperti Google Maps: diperbarui tiap 0.5 detik, bagian yang sudah dilewati langsung hilang, dan rute dicari ulang otomatis kalau salah belok lebih dari 40 meter."
+   },
+   {
+    "type": "Baru",
+    "text": "/jobconfig tampilan baru: daftar job dikelompokkan Sidejob/Job dengan status dan ringkasan, pengaturan dibagi per bagian, harga min-maks diisi sekali (contoh 0.02-0.05), status cukup diklik, semua dalam bahasa Indonesia."
+   },
+   {
+    "type": "Fix",
+    "text": "Keluar dari server tidak lagi memberi EXP (dulu setiap disconnect memberi EXP Package Sorter, bisa di-farm dengan relog)."
+   },
+   {
+    "type": "Fix",
+    "text": "Sweeper sekarang memberi EXP sesuai setting Sweeper di /jobconfig (dulu ikut angka Miner)."
+   },
+   {
+    "type": "Baru",
+    "text": "EXP untuk Farmer (jual panen), Fishing (jual ikan), Smuggler (antar paket), Wood Delivery dan Forager (jual buah). Angkanya bisa diatur di /jobconfig."
+   },
+   {
+    "type": "Baru",
+    "text": "Setiap 1 jam main (paycheck) memberi EXP, bawaan 10. Atur di /jobconfig > UMUM > Paycheck."
+   },
+   {
+    "type": "Fix",
+    "text": "Pesan Wood Delivery sekarang menampilkan uang yang benar- benar diterima (dulu dihitung $1 per kayu)."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.3",
+  "date": "19/11/2026",
+  "items": [
+   {
+    "type": "Fix",
+    "text": "Pemakaian memori server turun sekitar 55 MB (gamemode dari 183 MB jadi 128 MB) tanpa mengubah gameplay."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.2",
+  "date": "19/11/2026",
+  "items": [
+   {
+    "type": "Fix",
+    "text": "Titik Seeds Shop (/buyseeds) farmer muncul lagi di kebun. Dulu labelnya hilang dan malah muncul di dalam blackmarket."
+   },
+   {
+    "type": "Fix",
+    "text": "Job Food Vendor, Package Sorter, Arms Dealer, Lumberjack, Smuggler, Farmer dan Builder kembali dikenali dengan benar: titik /buyfood, /sorting, /buymaterials, /buychainsaw, /buyseeds dan perintah job lainnya bisa dipakai lagi oleh pemilik job yang benar."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.1",
+  "date": "19/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "Semua dynamic di luar ruangan sekarang punya map icon: ATM, impound, rumah dijual, apartemen, flat, private farm, furniture store, payphone, vending machine, toll, workshop, rental kendaraan."
+   },
+   {
+    "type": "Baru",
+    "text": "Business Furniture dan Electronic Store sekarang ikut punya icon toko."
+   },
+   {
+    "type": "Baru",
+    "text": "ATM, rumah dijual, payphone dan vending hanya tampil di radar saat dekat (150 m) supaya radar tidak penuh."
+   }
+  ]
+ },
+ {
+  "version": "v1.4.0",
+  "date": "19/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "/phone tampilan baru: bingkai HP sudut bulat, ikon flat (keypad, orang, chat, jam, iklan, kartu, lokasi, power) di atas lingkaran warna, grid rapi di tengah layar."
+   },
+   {
+    "type": "Baru",
+    "text": "/phone sekarang punya animasi ringan: HP muncul bertahap saat dibuka, ikon menyala saat ditekan, HP hilang bertahap saat ditutup. Aman untuk Android."
+   },
+   {
+    "type": "Baru",
+    "text": "Tombol TUTUP dan kartu iklan lebih gampang ditekan (area sentuh lebih besar). Di PC, ikon jadi abu gelap saat disorot mouse."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.9",
+  "date": "19/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "Business sekarang punya map icon sesuai tipenya: Fast Food icon burger, Retail, Weapons, Clothes, Dealership, Gas Station, GYM."
+   },
+   {
+    "type": "Baru",
+    "text": "Entrance bisa diberi map icon dengan /editentrance [id] icon [0-63]. Rumah sakit, DMV, bank, club, bar, barber, tattoo, Ammu-Nation dan sirkuit sudah diberi icon lewat SQL."
+   },
+   {
+    "type": "Fix",
+    "text": "Papan harga farmer sekarang selalu sama dengan /jobconfig: harga diacak ulang saat server start dan setiap admin mengubah config Farmer/Fishing. Papan menulis harga per gram."
+   },
+   {
+    "type": "Fix",
+    "text": "GPS line sekarang berupa kotak kuning di radar (gangzone) supaya tampil juga di Android."
+   },
+   {
+    "type": "Baru",
+    "text": "Semua sisa nama Dignity / D:RP diganti Classic Chronicles / CC:RP."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.8",
+  "date": "18/11/2026",
+  "items": [
+   {
+    "type": "Fix",
+    "text": "Mesin kendaraan tidak bisa dinyalakan lagi (sampai relog) setelah sekali gagal karena baterai lemah."
+   },
+   {
+    "type": "Fix",
+    "text": "Kendaraan sementara (/veh admin, kendaraan sidejob bus/sweeper/unloader, trailer trucker) selalu gagal menyala karena baterainya 0. Pengecekan baterai sekarang hanya untuk kendaraan pemain/faksi/job yang punya data baterai."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.7",
+  "date": "18/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "GPS: Console menampilkan jumlah data jalan yang termuat saat server start ([GPS] Map nodes loaded). Pemain diberi tahu kalau garis GPS gagal dibuat."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.6",
+  "date": "18/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "Ikon aplikasi /phone sekarang berupa logo (model GTA di atas lingkaran warna), bukan kotak polos. Power menampilkan ON/OFF."
+   },
+   {
+    "type": "Baru",
+    "text": "GPS line: titik-titik kuning di radar mengikuti jalan menuju tujuan /gps dan /map, dihitung ulang tiap 60 meter, hilang saat sampai. Butuh plugin GPS (samp-gps-plugin 1.4.1)."
+   },
+   {
+    "type": "Baru",
+    "text": "GPS line juga untuk job jarak jauh: trucker missions (ambil & antar trailer), /deliverywood, ambil crate ke gudang, smuggler, lumber, workshop, cari kendaraan. Tidak untuk checkpoint rumah/pintu, bus, sweeper, miner, sorting, unloader, ujian SIM, race."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.5",
+  "date": "18/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "/phone sekarang HP textdraw di tengah layar (aman untuk Android): jam, kotak iklan besar dari /ad, 8 aplikasi, tombol CLOSE besar. /phone list membuka menu lama."
+   },
+   {
+    "type": "Baru",
+    "text": "Aplikasi Ads di HP: tekan kotak iklan atau ikon Ads untuk melihat semua iklan per kategori."
+   },
+   {
+    "type": "Baru",
+    "text": "Kartu bank Bronze, Silver, Gold, Platinum, Diamond: batas saldo dan limit transfer harian (reset 00:00 WIB). Berlaku di bank, ATM dan M-Banking. Pemain lama otomatis dapat kartu sesuai saldonya."
+   },
+   {
+    "type": "Baru",
+    "text": "/upgradecard di bank: naik kartu dengan biaya dari saldo bank dan syarat jam main. /balance menampilkan info kartu."
+   },
+   {
+    "type": "Baru",
+    "text": "M-Banking di HP: aktivasi dengan PIN 6 angka, PIN diminta setiap transfer, terkunci 5 menit setelah salah 3 kali. Lupa PIN: /resetpin di bank."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.4",
+  "date": "18/11/2026",
+  "items": [
+   {
+    "type": "Fix",
+    "text": "/transfer dibatalkan kalau pemilik rekening tujuan keluar saat pengirim masih mengetik nominal, uang tidak hilang lagi."
+   },
+   {
+    "type": "Fix",
+    "text": "/propose tidak bisa ke diri sendiri atau ke pemain yang jauh, dan /approve marriage mengecek pelamar masih di dekat dan uangnya cukup."
+   },
+   {
+    "type": "Fix",
+    "text": "/selldrugs: Red Money diberikan dulu, drugs tidak hilang lagi saat inventory penuh. Jumlah sekarang dalam gram (dulu 2 = 200 gram)."
+   },
+   {
+    "type": "Fix",
+    "text": "Teks ketikan pemain yang berisi tanda % tidak rusak lagi (/ask, nama lokasi GPS, alasan tiket/jail, nama kontak, dll.)."
+   },
+   {
+    "type": "Fix",
+    "text": "Nominal uang di atas $999 dengan sen (contoh 1000.50) sekarang bisa dipakai."
+   },
+   {
+    "type": "Fix",
+    "text": "/inspect, /divorce dan /givemoney menolak pemain yang tidak ada dengan pesan yang jelas."
+   },
+   {
+    "type": "Fix",
+    "text": "Harga dealership tampil benar di label dan dialog jual."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.3",
+  "date": "18/11/2026",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "/health sekarang tampil sebagai textdraw di tengah layar: survival chance, status /giveup, max health dan kondisi 7 bagian tubuh dengan bar kotak-kotak. Ketik /health lagi untuk menutup."
+   },
+   {
+    "type": "Fix",
+    "text": "Status luka tidak lagi saling menimpa di bagian tubuh yang sama (Flesh wound dan Bruise dulu menghapus luka lain)."
+   },
+   {
+    "type": "Fix",
+    "text": "Vital wound sekarang menampilkan jumlah peluru yang benar (dulu dikurangi 2)."
+   },
+   {
+    "type": "Fix",
+    "text": "Katana sekarang dihitung seperti pisau (Graze, Cut, Bleeding) dan bisa memicu pendarahan."
+   },
+   {
+    "type": "Fix",
+    "text": "/giveup tidak lagi membaca status yang terpotong saat luka terlalu banyak. Aturannya tetap sama."
+   },
+   {
+    "type": "Fix",
+    "text": "Semua 21 warning saat compile dibereskan tanpa mengubah perilaku."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.2",
+  "date": "tanggal belum diketahui",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "Argo taxi \"Better Call Taxi CO.\": supir atur tarif per mil dengan /fare, penumpang melihat textdraw tarif, jarak dan total, bayar otomatis saat turun dan bisa /tip."
+   },
+   {
+    "type": "Baru",
+    "text": "Sistem Fitness Rating dan Max Health: rating per bagian tubuh naik dengan gym, turun permanen saat terluka, turun sedikit tiap 2 jam main tanpa gym, admin bisa /setfitness."
+   },
+   {
+    "type": "Baru",
+    "text": "Sistem pendarahan (bleeding): kena pisau atau peluru 5x di bagian yang sama, HP berkurang tiap detik (lebih cepat saat lari), bandage memperlambat, ada darah di tanah."
+   },
+   {
+    "type": "Baru",
+    "text": "Pelepasan properti untuk auto-sell pemilik tidak aktif dan /deletechar: properti kembali ke negara dan masuk antrean auction."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.1",
+  "date": "02/09/2025",
+  "items": [
+   {
+    "type": "Fix",
+    "text": "Fix Sidejob Forklift."
+   },
+   {
+    "type": "Baru",
+    "text": "Jika user memiliki status VIP Professional Donator, mereka diperbolehkan memiliki hingga dua job, sedangkan untuk user yang tidak memiliki status VIP, mereka hanya diizinkan memiliki satu job saja."
+   },
+   {
+    "type": "Fix",
+    "text": "Memperbaiki algoritma dan logika pada fitur private farm."
+   }
+  ]
+ },
+ {
+  "version": "v1.3.0",
+  "date": "25/08/2025",
+  "items": [
+   {
+    "type": "Baru",
+    "text": "New mapping exterior Workshop di Market."
+   },
+   {
+    "type": "Baru",
+    "text": "New mapping exterior jembatan Ocean Docks Untuk Sidejob Package Sortir."
+   },
+   {
+    "type": "Baru",
+    "text": "Update SideJob Sorting Package."
+   },
+   {
+    "type": "Baru",
+    "text": "New mapping exterior Idlewood Field."
+   },
+   {
+    "type": "Baru",
+    "text": "Memperbarui SideJob Cargo Unloader secara signifikan"
+   }
+  ]
+ },
+ {
+  "version": "v1.2.9",
+  "date": "18/08/2025",
+  "items": [
+   {
+    "type": "Fix",
+    "text": "Perbaikan pada perintah /unloadplant di job farmer, harga jual kini sudah sesuai."
+   },
+   {
+    "type": "Fix",
+    "text": "Perbaikan pada mode HBE classic style, rasa lapar dan energi sekarang berkurang dengan normal."
+   },
+   {
+    "type": "Baru",
+    "text": "Penambahan mapping baru di Dermaga SMB."
+   },
+   {
+    "type": "Baru",
+    "text": "Penghapusan gaya bertarung \"knee head\"."
+   }
+  ]
+ }
+]
