@@ -34,6 +34,22 @@
    {
     "type": "ADD",
     "text": "Down A Mine: mapping tambang bawah tanah baru di bawah Hunter Quarry."
+   },
+   {
+    "type": "ADJ",
+    "text": "Miner: tidak perlu lagi bolak-balik antar batu. Ketik /mine lalu tekan N di batu tambang, hasilnya langsung keluar (jenis ore, kemurnian dan harga). Menambang menguras haus."
+   },
+   {
+    "type": "ADJ",
+    "text": "Harga Ore: sekarang dihitung dari kemurniannya (purity). Diamond dengan kemurnian rendah bisa lebih murah dari Gold dengan kemurnian tinggi."
+   },
+   {
+    "type": "ADD",
+    "text": "/minestop: selesai menambang dan ambil gaji yang terkumpul (maksimal $800 per sesi)."
+   },
+   {
+    "type": "ADD",
+    "text": "Jeda Batu Tambang: batu yang sudah ditambang siapa pun harus menunggu 1 jam sebelum bisa ditambang lagi. Sisa waktunya tertulis di batu."
    }
   ]
  },
