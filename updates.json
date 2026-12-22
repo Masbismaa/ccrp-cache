@@ -54,6 +54,10 @@
    {
     "type": "ADD",
     "text": "Siram Hujan: saat hujan, tanaman farm yang sudah dipupuk otomatis tersiram tiap jeda siram 30 menit, tidak perlu /waterplant manual."
+   },
+   {
+    "type": "ADD",
+    "text": "Cuaca Hujan: hujan sekarang bisa turun sendiri. Tiap jam cuaca diundi, 60% cerah dan 40% hujan (kadang badai)."
    }
   ]
  },
