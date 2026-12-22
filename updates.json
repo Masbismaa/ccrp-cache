@@ -37,7 +37,7 @@
    },
    {
     "type": "ADJ",
-    "text": "Miner: tidak perlu lagi bolak-balik antar batu. Ketik /startmining lalu tekan N di batu tambang, hasilnya langsung keluar (jenis ore, kemurnian dan harga). Menambang menguras haus."
+    "text": "Miner: tidak perlu lagi bolak-balik antar batu. Ketik /startmining di titik tambang lalu tekan N di batu tambang, hasilnya langsung keluar (jenis ore, kemurnian dan harga). Menambang menguras haus."
    },
    {
     "type": "ADJ",
