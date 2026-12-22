@@ -50,10 +50,6 @@
    {
     "type": "ADD",
     "text": "Jeda Batu Tambang: batu yang sudah ditambang siapa pun harus menunggu 1 jam sebelum bisa ditambang lagi. Sisa waktunya tertulis di batu."
-   },
-   {
-    "type": "ADD",
-    "text": "Auto RP Slang: khusus karakter Canelo_Murphy, otomatis mengirim /me dan /do slang USA saat bekerja (trucker, miner, lumberjack, farmer, mechanic, fishing, sidejob), masuk dan keluar kendaraan, memakai kendaraan dan helm, makan dan minum, menelepon, belanja, mengeluarkan senjata, tugas polisi dan medic, serta /rp."
    }
   ]
  },
