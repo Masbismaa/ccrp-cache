@@ -50,6 +50,10 @@
    {
     "type": "ADD",
     "text": "Jeda Batu Tambang: batu yang sudah ditambang siapa pun harus menunggu 1 jam sebelum bisa ditambang lagi. Sisa waktunya tertulis di batu."
+   },
+   {
+    "type": "ADD",
+    "text": "Siram Hujan: saat hujan, tanaman farm yang sudah dipupuk otomatis tersiram tiap jeda siram 30 menit, tidak perlu /waterplant manual."
    }
   ]
  },
