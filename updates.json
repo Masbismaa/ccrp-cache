@@ -37,7 +37,7 @@
    },
    {
     "type": "ADJ",
-    "text": "Miner: tidak perlu lagi bolak-balik antar batu. Ketik /mine lalu tekan N di batu tambang, hasilnya langsung keluar (jenis ore, kemurnian dan harga). Menambang menguras haus."
+    "text": "Miner: tidak perlu lagi bolak-balik antar batu. Ketik /startmining lalu tekan N di batu tambang, hasilnya langsung keluar (jenis ore, kemurnian dan harga). Menambang menguras haus."
    },
    {
     "type": "ADJ",
@@ -45,7 +45,7 @@
    },
    {
     "type": "ADD",
-    "text": "/minestop: selesai menambang dan ambil gaji yang terkumpul. Tidak ada batas uang, yang membatasi hanya haus."
+    "text": "/startmining dan /stopmining: mulai dan selesai menambang. Gaji yang terkumpul dibayar saat /stopmining. Tidak ada batas uang, yang membatasi hanya haus."
    },
    {
     "type": "ADD",
