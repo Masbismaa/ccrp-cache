@@ -1,227 +1,95 @@
 [
  {
-  "version": "v1.5.5",
-  "date": "01/12/2026",
+  "version": "v1.5.8",
+  "date": "22/12/2026",
   "items": [
    {
-    "type": "ADD",
-    "text": "Memilih ikan di /myfish membuka menu See Fish (nama, berat, rarity, tombol Hold), Give Fish (ke pemain dalam 3 meter) dan Release Fish."
-   },
-   {
-    "type": "FIX",
-    "text": "Ikan yang dipilih di /myfish selalu sesuai slotnya, dulu bisa salah ikan kalau ada slot kosong."
-   },
-   {
     "type": "ADJ",
-    "text": "/buybait sekarang cukup diisi jumlah umpan, harga dihitung otomatis."
-   },
-   {
-    "type": "FIX",
-    "text": "Ikan yang sedang dipegang tidak lagi hilang sendiri."
-   },
-   {
-    "type": "ADJ",
-    "text": "/holdfish sekarang dibawa di depan dada dengan dua tangan seperti membawa crate."
-   },
-   {
-    "type": "ADJ",
-    "text": "Damage senjata diturunkan supaya baku tembak lebih lama: peluru Normal 30%, Surplus 35%, JHP 40%, peluru karet 15%."
+    "text": "Trucker Crate: Yankee dan Flatbed sekarang bisa dipakai sejak skill Trucker Lv 1, tapi muatannya dibatasi 10 crate. Kapasitas asli (Yankee 15, Flatbed 20) terbuka di skill Trucker Lv 2."
    },
    {
     "type": "ADD",
-    "text": "Anti cheat: Sprint Hook (lari super cepat) langsung di-kick. Mobil yang ditabrak pemain tidak lagi dianggap car troll."
+    "text": "Rest Area Whetstone: mapping baru rest area di pom bensin Whetstone."
    },
    {
     "type": "ADD",
-    "text": "Anti cheat: aimbot dirombak untuk semua senjata termasuk Desert Eagle dan Shotgun. Tembakan yang terus kena target bergerak dari jauh langsung di-kick."
+    "text": "Binco Ganton: gedung Binco Ganton tampil dengan mapping baru."
    },
    {
     "type": "ADD",
-    "text": "Anti cheat: aimbot headshot, 4 dari 5 peluru kena kepala dari jarak jauh, langsung di-kick."
+    "text": "City Hall: exterior City Hall Pershing Square diganti mapping baru."
    },
    {
     "type": "ADD",
-    "text": "Anti cheat: damager (peluru palsu), silent aim dan rapid fire Shotgun ditolak dan di-kick."
+    "text": "Black Market: interior baru. Titik /creategun dan meja Gun Workbench ikut pindah ke interior baru."
    },
    {
     "type": "ADD",
-    "text": "Anti cheat: kabur saat injured atau kena taser, menembak saat injured atau diborgol, dan melepas borgol pakai cheat langsung di-kick."
+    "text": "Fast Food: interior baru, ditambah exterior Subway di Burger Shot Vinewood."
+   },
+   {
+    "type": "ADD",
+    "text": "Ocean Docks: mapping baru di area kuli angkut."
+   },
+   {
+    "type": "ADD",
+    "text": "Down A Mine: mapping tambang bawah tanah baru di bawah Hunter Quarry."
    }
   ]
  },
  {
-  "version": "v1.5.4",
-  "date": "01/12/2026",
+  "version": "v1.5.7",
+  "date": "08/12/2026",
   "items": [
    {
-    "type": "FIX",
-    "text": "Anti cheat: posisi, darah, armor dan senjata hasil cheat tidak ikut tersimpan saat pemain di-kick."
+    "type": "ADD",
+    "text": "Mobil tanpa Offroad Wheels jadi berat dan licin saat keluar jalan raya di daerah pedesaan dan hutan, paling parah di gurun dan pantai. Di dalam kota tidak berpengaruh. Mobil off-road seperti Sandking, Mesa, Rancher dan Patriot tidak terpengaruh."
    },
    {
     "type": "ADD",
-    "text": "Anti cheat: tembakan silent aim ke pemain di luar arah kamera ditolak."
+    "text": "Korban terjepit: tabrakan keras (80 km/h ke atas) bisa membuat orang di dalam mobil terjepit dan tidak bisa keluar. Sabuk pengaman memperkecil peluangnya, motor tidak bisa terjepit."
    },
    {
     "type": "ADD",
-    "text": "Anti cheat: kendaraan yang melaju dengan mesin mati langsung dihentikan."
+    "text": "Korban terjepit darahnya turun pelan-pelan (berhenti di 10) dan harus /call 911. Medic on duty mengeluarkan korban dengan /extricate (20 detik, darah korban penuh)."
+   },
+   {
+    "type": "ADD",
+    "text": "Kalau Medic on duty kurang dari 2 atau tidak ada yang datang dalam 3 menit, tim penyelamat kota (damkar dan ambulans) datang memotong pintu. Darah korban jadi 40% dan biaya $300 dipotong dari bank."
+   },
+   {
+    "type": "ADD",
+    "text": "Attachment senjata: Silencer, Extended Mag, Holo Sight dan ACOG untuk senjata api (part yang bisa dipasang beda per senjata). Dipasang lewat /attachment di meja Gun Workbench di blackmarket pakai Materials."
+   },
+   {
+    "type": "ADD",
+    "text": "Efek attachment: Silencer tidak memicu laporan polisi dan warga tidak dengar (damage -10%), Extended Mag amunisi x1.5, Holo Sight / ACOG damage penuh di atas 40 m dan skill tembak +150 / +300."
+   },
+   {
+    "type": "ADD",
+    "text": "Attachment terlihat di senjata dan posisinya bisa diatur lewat panel di meja Gun Workbench. Attachment rusak dan lepas setelah dipakai menembak terus, hilang kalau mati atau disita polisi."
    },
    {
     "type": "ADJ",
-    "text": "Anti cheat: semua cheat yang terdeteksi langsung di-kick tanpa peringatan dan tanpa toleransi lag."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: pilihan dialog di luar daftar (dialog hack) ditolak dan langsung di-kick."
-   },
-   {
-    "type": "FIX",
-    "text": "Anti cheat: car troll langsung di-kick dan batas lempar kendaraan diperketat."
-   },
-   {
-    "type": "FIX",
-    "text": "Anti cheat: AirBreak dicek lebih sering, posisi langsung dikembalikan dan di-kick."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: blink atau desync saat membidik di-kick, posisi palsunya tidak terlihat pemain lain."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: pemain kebal peluru (godmode) langsung di-kick."
-   },
-   {
-    "type": "ADJ",
-    "text": "Dialog kode verifikasi saat register sekarang mengarahkan untuk cek email."
-   },
-   {
-    "type": "ADD",
-    "text": "Fishing: 16 jenis ikan baru dengan model sendiri dan rarity per zona Small, Medium dan Large. Hiu dan pari hanya ada di zona Large."
-   },
-   {
-    "type": "ADD",
-    "text": "Fishing: Megalodon dan Nessie, ikan legendaris yang sangat langka di zona Large."
-   },
-   {
-    "type": "ADD",
-    "text": "/holdfish [slot] untuk memegang ikan supaya terlihat pemain sekitar, ketik lagi untuk menyimpan."
+    "text": "/weapons sekarang menampilkan attachment, pilih senjata untuk melihat kondisi, amunisi dan efek attachment."
    }
   ]
  },
  {
-  "version": "v1.5.3",
-  "date": "29/11/2026",
+  "version": "v1.5.6",
+  "date": "05/12/2026",
   "items": [
    {
-    "type": "FIX",
-    "text": "Stres sekarang naik +3 saat ada tembakan dalam jarak 30 meter (dulu +2 dalam 20 meter, hampir tidak terasa), maksimal sekali tiap 5 detik."
-   },
-   {
-    "type": "ADD",
-    "text": "Penembak juga ikut stres +2 saat menembak (tidak berlaku di latihan menembak Ammu-Nation)."
-   },
-   {
-    "type": "FIX",
-    "text": "Vest di badan tidak berkedip lagi saat membawa pistol. Selama vest dipakai, pistol tidak tampil di pinggang."
-   },
-   {
-    "type": "FIX",
-    "text": "Saat memakai vest, tembakan atau pukulan ke kepala, tangan dan kaki sekarang mengurangi darah, armor tetap utuh. Armor hanya berkurang kalau yang kena dada, perut atau punggung."
-   },
-   {
-    "type": "ADD",
-    "text": "Pemain baru di bawah level 3 tidak bisa memukul. Pukulan dan senjata jarak dekat dari pemain di bawah level 3 tidak memberi damage."
-   },
-   {
     "type": "ADJ",
-    "text": "Latihan menembak di Ammu-Nation sekarang memakai senjata pinjaman, peluru milik sendiri tidak berkurang. Target latihan bergerak dan menyebar di seluruh ruang tembak."
-   },
-   {
-    "type": "ADJ",
-    "text": "Skill senjata naik lebih lambat dan turun pelan kalau lama tidak latihan."
-   },
-   {
-    "type": "ADJ",
-    "text": "Country Rifle dan peluru karet di Ammu-Nation ditutup sementara."
+    "text": "Mechanic Center: menu Install Mods sekarang hanya menampilkan part yang cocok dengan kendaraan."
    },
    {
     "type": "ADD",
-    "text": "Alat GYM milik negara sekarang terpasang otomatis, selalu kondisi penuh, dan tidak aus."
+    "text": "Mechanic Center: Upgrade Fuel 3 level, kapasitas tangki 100 / 150 / 200 liter (250 component per level)."
    },
    {
     "type": "FIX",
-    "text": "/fitness sekarang mengurangi rasa haus, bukan menambah."
-   },
-   {
-    "type": "FIX",
-    "text": "Rute GPS tidak lagi dihitung ulang terus saat jauh dari jalan."
-   },
-   {
-    "type": "FIX",
-    "text": "Vest dan armor tidak hilang lagi setelah admin /aod (on lalu off duty)."
-   },
-   {
-    "type": "ADD",
-    "text": "/vestoff untuk melepas vest. Vest yang dilepas dibuang, tidak kembali ke inventory."
-   },
-   {
-    "type": "ADD",
-    "text": "/stats sekarang menampilkan status ekonomi di bawah uang (Poor, Lower Class, Middle Class, Upper Class, Rich) dari uang tunai + bank."
-   },
-   {
-    "type": "DEL",
-    "text": "/renewplate dihapus. Plat yang habis masa berlakunya dicabut, beli plat baru lewat /buyplate."
-   },
-   {
-    "type": "FIX",
-    "text": "Mapping LSPD, LSES, City Hall dan Mechanic Center tidak berkedip lagi di semua pengaturan grafik (termasuk Potato dan Low), dan tidak jatuh menembus lantai."
-   },
-   {
-    "type": "FIX",
-    "text": "Setelah masuk/keluar pintu atau teleport, karakter ditahan sebentar sampai mapping selesai dimuat (maksimal 5 detik), supaya tidak jatuh."
-   },
-   {
-    "type": "FIX",
-    "text": "Fightstyle Kungfu dan Grabkick di GYM sekarang bisa dibeli dan dipilih di /changefightstyle. Fightstyle tidak lagi didapat gratis saat uang kurang."
-   },
-   {
-    "type": "FIX",
-    "text": "Semua pintu masuk/keluar interior (termasuk LSES, LSPD, City Hall) sekarang menahan karakter sampai mapping termuat. Kalau tetap jatuh menembus lantai dalam 12 detik setelah lewat pintu, karakter otomatis dikembalikan ke depan pintu."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: deteksi tambahan untuk AirBreak pelan dan Fly Hack yang sebelumnya lolos. Posisi dikembalikan saat terdeteksi, terdeteksi 2x dalam 1 menit = kick."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: damage dari luar jangkauan senjata atau dari interior/world lain (silent aim, damage palsu) dibatalkan, darah dan armor korban tetap utuh. Terdeteksi 2x dalam 1 menit = kick."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: car troll / rvanka (kendaraan kosong ditarik, diteleport atau dilempar cheat) ditolak, kendaraan tetap di tempatnya dan admin mendapat laporan."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: tembakan ke pemain atau kendaraan dari luar jangkauan senjata tidak dikirim ke pemain lain (tidak ada damage)."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: Super Jump (melompat lebih dari 8 meter) dan masuk kendaraan yang terkunci (bypass kunci) terdeteksi. Posisi dikembalikan atau dikeluarkan dari kendaraan, terdeteksi 2x dalam 1 menit = kick."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat: bot yang menyamar jadi NPC untuk memenuhi slot server langsung di-kick."
-   },
-   {
-    "type": "FIX",
-    "text": "Anti cheat spawn senjata diperketat: server sekarang mencatat sendiri senjata yang benar-benar diberikan. Senjata hasil cheat langsung dibuang (senjata asli tetap), tembakan dan damage-nya tidak berlaku, dan pemain di-kick."
-   },
-   {
-    "type": "FIX",
-    "text": "Anti cheat darah dan armor diperketat: server mencatat sendiri darah dan armor yang diberikan. Darah atau armor yang naik tanpa dari server langsung dikembalikan, terdeteksi 2x dalam 1 menit = kick."
-   },
-   {
-    "type": "ADD",
-    "text": "Anti cheat damage hack: peluru yang mengenai pemain lebih cepat dari batas senjatanya ditolak (tidak ada damage), terdeteksi 2x dalam 1 menit = kick."
+    "text": "Harga BBM di SPBU dibatasi maksimal 3x harga rekomendasi ($3.00 per 2 liter untuk Regular). Dulu harga lama bisa sampai $112.50 per 2 liter."
    }
   ]
  }
