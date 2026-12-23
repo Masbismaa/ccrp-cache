@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:15:37.544Z",
+ "updated": "2026-12-23T03:22:52.371Z",
  "files": [
   {
    "name": "0x026A56B8.dff",
@@ -80,6 +80,10 @@
   {
    "name": "0x254F6A4B.txd",
    "size": 174980
+  },
+  {
+   "name": "0x26A56B8.dff",
+   "size": 930
   },
   {
    "name": "0x27D82301.dff",
@@ -218,8 +222,16 @@
    "size": 161856
   },
   {
+   "name": "0x6640B45.dff",
+   "size": 930
+  },
+  {
    "name": "0x6677D047.dff",
    "size": 240744
+  },
+  {
+   "name": "0x673A8FC.dff",
+   "size": 375360
   },
   {
    "name": "0x67D6FCBC.dff",
@@ -248,6 +260,10 @@
   {
    "name": "0x6D76E966.txd",
    "size": 632276
+  },
+  {
+   "name": "0x6EF8338.dff",
+   "size": 144227
   },
   {
    "name": "0x6FF72225.txd",
@@ -282,8 +298,16 @@
    "size": 16552
   },
   {
+   "name": "0x81826F4.dff",
+   "size": 930
+  },
+  {
    "name": "0x81D9A69D.txd",
    "size": 826512
+  },
+  {
+   "name": "0x860BCC3.dff",
+   "size": 2048
   },
   {
    "name": "0x86B333A1.txd",
@@ -470,6 +494,10 @@
    "size": 124365
   },
   {
+   "name": "0xD2DE7B1.txd",
+   "size": 3095720
+  },
+  {
    "name": "0xD518AB28.dff",
    "size": 133120
   },
@@ -496,6 +524,18 @@
   {
    "name": "0xE6F4AA5E.dff",
    "size": 201304
+  },
+  {
+   "name": "0xED5B123.dff",
+   "size": 5101189
+  },
+  {
+   "name": "0xEF10189.txd",
+   "size": 87608
+  },
+  {
+   "name": "0xEF54EFD.txd",
+   "size": 87952
   },
   {
    "name": "0xF3C126C8.dff",
