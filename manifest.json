@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:57:08.670Z",
+ "updated": "2026-12-23T03:15:37.544Z",
  "files": [
   {
    "name": "0x026A56B8.dff",
@@ -24,6 +24,10 @@
   {
    "name": "0x0860BCC3.dff",
    "size": 2048
+  },
+  {
+   "name": "0x0D2DE7B1.txd",
+   "size": 3095720
   },
   {
    "name": "0x0ED5B123.dff",
@@ -428,10 +432,6 @@
   {
    "name": "0xC0BCC7C2.dff",
    "size": 1333888
-  },
-  {
-   "name": "0xC241A185.txd",
-   "size": 3083048
   },
   {
    "name": "0xC4397BFB.dff",
