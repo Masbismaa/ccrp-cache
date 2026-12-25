@@ -14,6 +14,10 @@
    {
     "type": "FIX",
     "text": "Component di Bak: peti component yang dimuat ke pickup sekarang terlihat."
+   },
+   {
+    "type": "ADD",
+    "text": "Senjata Jatuh Saat Mati: kalau kamu tumbang, semua senjata yang kamu bawa jatuh di tempat itu dan bisa diambil siapa saja. Senjata duty faction tidak ikut jatuh."
    }
   ]
  },
