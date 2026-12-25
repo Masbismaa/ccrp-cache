@@ -22,6 +22,10 @@
    {
     "type": "ADJ",
     "text": "Jeda Jual Panen: setelah menjual hasil panen, lama jeda jual berikutnya sekarang ditulis di chat, termasuk potongan 1/3 dari skill Farmer Lv 3 ke atas (jual langsung 30 jadi 20 menit, lewat pickup 25 jadi sekitar 17 menit)."
+   },
+   {
+    "type": "ADJ",
+    "text": "Jeda Siram Tanaman: jeda antar siraman tanaman farm naik dari 30 jadi 60 menit, termasuk yang disiram hujan. Sisa waktunya tidak ditampilkan lagi, tunggu sampai tanahnya kering."
    }
   ]
  },
