@@ -1,0 +1,154 @@
+[
+ {
+  "version": "v1.5.9",
+  "date": "25/12/2026",
+  "items": [
+   {
+    "type": "ADD",
+    "text": "Muatan Terlihat di Bak: bak Flatbed, Bobcat, Sadler dan Yosemite sekarang menampilkan muatannya, yaitu crate Trucker (Flatbed), kayu Lumberjack dan hasil panen Farmer. Muatan habis, isinya ikut hilang dari bak."
+   },
+   {
+    "type": "DEL",
+    "text": "Ban Offroad: mobil tanpa Offroad Wheels tidak lagi jadi berat dan licin saat keluar jalan raya."
+   },
+   {
+    "type": "FIX",
+    "text": "Component di Bak: peti component yang dimuat ke pickup sekarang terlihat."
+   },
+   {
+    "type": "ADD",
+    "text": "Senjata Jatuh Saat Mati: kalau kamu tumbang, semua senjata yang kamu bawa jatuh di tempat itu dan bisa diambil siapa saja. Senjata duty faction tidak ikut jatuh."
+   },
+   {
+    "type": "ADJ",
+    "text": "Jeda Jual Panen: setelah menjual hasil panen, lama jeda jual berikutnya sekarang ditulis di chat, termasuk potongan 1/3 dari skill Farmer Lv 3 ke atas (jual langsung 30 jadi 20 menit, lewat pickup 25 jadi sekitar 17 menit)."
+   },
+   {
+    "type": "ADJ",
+    "text": "Jeda Siram Tanaman: jeda antar siraman tanaman farm naik dari 30 jadi 60 menit, termasuk yang disiram hujan. Sisa waktunya tidak ditampilkan lagi, tunggu sampai tanahnya kering."
+   },
+   {
+    "type": "ADJ",
+    "text": "Bahasa: seluruh teks game sekarang berbahasa Inggris dari awal. Untuk Bahasa Indonesia, pilih di /settings > Language."
+   }
+  ]
+ },
+ {
+  "version": "v1.5.8",
+  "date": "22/12/2026",
+  "items": [
+   {
+    "type": "ADJ",
+    "text": "Trucker Crate: Yankee dan Flatbed sekarang bisa dipakai sejak skill Trucker Lv 1, tapi muatannya dibatasi 10 crate. Kapasitas asli (Yankee 15, Flatbed 20) terbuka di skill Trucker Lv 2."
+   },
+   {
+    "type": "ADD",
+    "text": "Rest Area Whetstone: mapping baru rest area di pom bensin Whetstone."
+   },
+   {
+    "type": "ADD",
+    "text": "Binco Ganton: gedung Binco Ganton tampil dengan mapping baru."
+   },
+   {
+    "type": "ADD",
+    "text": "City Hall: exterior City Hall Pershing Square diganti mapping baru."
+   },
+   {
+    "type": "ADD",
+    "text": "Black Market: interior baru. Titik /creategun dan meja Gun Workbench ikut pindah ke interior baru."
+   },
+   {
+    "type": "ADD",
+    "text": "Fast Food: interior baru, ditambah exterior Subway di Burger Shot Vinewood."
+   },
+   {
+    "type": "ADD",
+    "text": "Ocean Docks: mapping baru di area kuli angkut."
+   },
+   {
+    "type": "ADD",
+    "text": "Down A Mine: mapping tambang bawah tanah baru di bawah Hunter Quarry."
+   },
+   {
+    "type": "ADJ",
+    "text": "Miner: tidak perlu lagi bolak-balik antar batu. Ketik /startmining di titik tambang lalu tekan N di batu tambang, hasilnya langsung keluar (jenis ore, kemurnian dan harga). Menambang menguras haus."
+   },
+   {
+    "type": "ADJ",
+    "text": "Harga Ore: sekarang dihitung dari kemurniannya (purity). Diamond dengan kemurnian rendah bisa lebih murah dari Gold dengan kemurnian tinggi."
+   },
+   {
+    "type": "ADD",
+    "text": "/startmining dan /stopmining: mulai dan selesai menambang. Gaji yang terkumpul dibayar saat /stopmining. Tidak ada batas uang, yang membatasi hanya haus."
+   },
+   {
+    "type": "ADD",
+    "text": "Jeda Batu Tambang: batu yang sudah ditambang siapa pun harus menunggu 1 jam sebelum bisa ditambang lagi. Sisa waktunya tertulis di batu."
+   },
+   {
+    "type": "ADD",
+    "text": "Siram Hujan: saat hujan, tanaman farm yang sudah dipupuk otomatis tersiram tiap jeda siram 30 menit, tidak perlu /waterplant manual."
+   },
+   {
+    "type": "ADD",
+    "text": "Cuaca Hujan: hujan sekarang bisa turun sendiri. Tiap jam cuaca diundi, 60% cerah dan 40% hujan (kadang badai)."
+   }
+  ]
+ },
+ {
+  "version": "v1.5.7",
+  "date": "08/12/2026",
+  "items": [
+   {
+    "type": "ADD",
+    "text": "Mobil tanpa Offroad Wheels jadi berat dan licin saat keluar jalan raya di daerah pedesaan dan hutan, paling parah di gurun dan pantai. Di dalam kota tidak berpengaruh. Mobil off-road seperti Sandking, Mesa, Rancher dan Patriot tidak terpengaruh."
+   },
+   {
+    "type": "ADD",
+    "text": "Korban terjepit: tabrakan keras (80 km/h ke atas) bisa membuat orang di dalam mobil terjepit dan tidak bisa keluar. Sabuk pengaman memperkecil peluangnya, motor tidak bisa terjepit."
+   },
+   {
+    "type": "ADD",
+    "text": "Korban terjepit darahnya turun pelan-pelan (berhenti di 10) dan harus /call 911. Medic on duty mengeluarkan korban dengan /extricate (20 detik, darah korban penuh)."
+   },
+   {
+    "type": "ADD",
+    "text": "Kalau Medic on duty kurang dari 2 atau tidak ada yang datang dalam 3 menit, tim penyelamat kota (damkar dan ambulans) datang memotong pintu. Darah korban jadi 40% dan biaya $300 dipotong dari bank."
+   },
+   {
+    "type": "ADD",
+    "text": "Attachment senjata: Silencer, Extended Mag, Holo Sight dan ACOG untuk senjata api (part yang bisa dipasang beda per senjata). Dipasang lewat /attachment di meja Gun Workbench di blackmarket pakai Materials."
+   },
+   {
+    "type": "ADD",
+    "text": "Efek attachment: Silencer tidak memicu laporan polisi dan warga tidak dengar (damage -10%), Extended Mag amunisi x1.5, Holo Sight / ACOG damage penuh di atas 40 m dan skill tembak +150 / +300."
+   },
+   {
+    "type": "ADD",
+    "text": "Attachment terlihat di senjata dan posisinya bisa diatur lewat panel di meja Gun Workbench. Attachment rusak dan lepas setelah dipakai menembak terus, hilang kalau mati atau disita polisi."
+   },
+   {
+    "type": "ADJ",
+    "text": "/weapons sekarang menampilkan attachment, pilih senjata untuk melihat kondisi, amunisi dan efek attachment."
+   }
+  ]
+ },
+ {
+  "version": "v1.5.6",
+  "date": "05/12/2026",
+  "items": [
+   {
+    "type": "ADJ",
+    "text": "Mechanic Center: menu Install Mods sekarang hanya menampilkan part yang cocok dengan kendaraan."
+   },
+   {
+    "type": "ADD",
+    "text": "Mechanic Center: Upgrade Fuel 3 level, kapasitas tangki 100 / 150 / 200 liter (250 component per level)."
+   },
+   {
+    "type": "FIX",
+    "text": "Harga BBM di SPBU dibatasi maksimal 3x harga rekomendasi ($3.00 per 2 liter untuk Regular). Dulu harga lama bisa sampai $112.50 per 2 liter."
+   }
+  ]
+ }
+]
